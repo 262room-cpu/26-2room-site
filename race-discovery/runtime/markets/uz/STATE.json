@@ -1,28 +1,28 @@
 {
   "status": "PASS_WITH_REVIEW_QUEUE",
-  "run_id": "20261204T052756Z",
-  "started_at": "2026-12-04T05:27:56+00:00",
+  "run_id": "20261207T155631Z",
+  "started_at": "2026-12-07T15:56:31+00:00",
   "phase": "DONE",
   "queries_completed": 16,
-  "urls_discovered": 21,
-  "signals_accepted": 34,
-  "urls_checked": 20,
+  "urls_discovered": 27,
+  "signals_accepted": 38,
+  "urls_checked": 27,
   "raw_candidates": 1,
-  "finished_at": "2026-12-04T05:28:27+00:00",
+  "finished_at": "2026-12-07T15:57:08+00:00",
   "last_summary": {
-    "run_id": "20261204T052756Z",
-    "started_at": "2026-12-04T05:27:56+00:00",
-    "finished_at": "2026-12-04T05:28:27+00:00",
+    "run_id": "20261207T155631Z",
+    "started_at": "2026-12-07T15:56:31+00:00",
+    "finished_at": "2026-12-07T15:57:08+00:00",
     "queries": 16,
-    "search_hits_seen": 78,
-    "search_hits_accepted": 34,
-    "search_hits_rejected": 44,
+    "search_hits_seen": 85,
+    "search_hits_accepted": 38,
+    "search_hits_rejected": 47,
     "page_geo_rejected": 0,
-    "signals": 34,
+    "signals": 38,
     "private_signals": 0,
     "private_inbox_source": "NONE",
-    "urls_discovered": 21,
-    "urls_checked": 20,
+    "urls_discovered": 27,
+    "urls_checked": 27,
     "hubs_detected": 0,
     "hub_links_discovered": 0,
     "telegram_feeds": 0,
@@ -37,7 +37,7 @@
     "updated": 1,
     "conflicts": 0,
     "catalog_source": "SUPABASE:ma.26-2room.com/events_with_stats",
-    "catalog_events": 112,
+    "catalog_events": 114,
     "catalog_relations": {
       "NOT_IN_APP": 1
     },
@@ -54,13 +54,7 @@
     "organizer_contact_status_counts": {
       "NEEDS_IDENTITY_CHECK": 1
     },
-    "errors": [
-      {
-        "phase": "FETCH",
-        "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOS1lUcW5jM2dWbHpOVmdPOGZMU3FZeUV4NUNnU3ZFMVo3ODBDS3lPb2FCcURiR0ZMZVd6bVhaOUVJWTJBdHJkR3lFVTNrcFZOX0V0RHV2SHB4ZmdQRGt0Smh5RG5yaHVQbGU5dFBXYzg3c2NCNGtpUmpTY09GZkJVWG9DcUlpMWVGQ3ZCWHliWTdEVFdiYUVGWjhjWFNpSldMUzVjTWVjVVkwQUNkX0NPV29lbkMxRlpUb2F4dTZhTm84YWVCZExidnduV3pRbmh3NmlialN3?oc=5",
-        "error": "HTTPError: HTTP Error 429: Too Many Requests"
-      }
-    ]
+    "errors": []
   },
   "catalog_source": "SUPABASE:ma.26-2room.com/events_with_stats",
   "hubs_detected": 0,
