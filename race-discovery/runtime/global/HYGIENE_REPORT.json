@@ -1,28 +1,8 @@
 {
-  "generated_at": "2026-12-07T15:57:08+00:00",
+  "generated_at": "2026-12-08T15:47:48+00:00",
   "markets": [
     {
       "market_code": "am",
-      "candidates_before": 0,
-      "quarantined": 0,
-      "same_edition_duplicates_collapsed": 0,
-      "variant_evidence_rows_removed": 0,
-      "variant_sources_sanitized": 0,
-      "candidates_after": 0,
-      "evidence_rows_compacted": 0
-    },
-    {
-      "market_code": "az",
-      "candidates_before": 0,
-      "quarantined": 0,
-      "same_edition_duplicates_collapsed": 0,
-      "variant_evidence_rows_removed": 0,
-      "variant_sources_sanitized": 0,
-      "candidates_after": 0,
-      "evidence_rows_compacted": 0
-    },
-    {
-      "market_code": "by",
       "candidates_before": 1,
       "quarantined": 0,
       "quarantine_reasons": {},
@@ -30,6 +10,32 @@
       "variant_evidence_rows_removed": 0,
       "variant_sources_sanitized": 0,
       "candidates_after": 1,
+      "related_rows_removed": 0,
+      "organizers_removed": 0,
+      "evidence_rows_compacted": 0
+    },
+    {
+      "market_code": "az",
+      "candidates_before": 1,
+      "quarantined": 0,
+      "quarantine_reasons": {},
+      "same_edition_duplicates_collapsed": 0,
+      "variant_evidence_rows_removed": 0,
+      "variant_sources_sanitized": 0,
+      "candidates_after": 1,
+      "related_rows_removed": 0,
+      "organizers_removed": 0,
+      "evidence_rows_compacted": 0
+    },
+    {
+      "market_code": "by",
+      "candidates_before": 2,
+      "quarantined": 0,
+      "quarantine_reasons": {},
+      "same_edition_duplicates_collapsed": 0,
+      "variant_evidence_rows_removed": 0,
+      "variant_sources_sanitized": 0,
+      "candidates_after": 2,
       "related_rows_removed": 0,
       "organizers_removed": 0,
       "evidence_rows_compacted": 0
@@ -49,31 +55,29 @@
     },
     {
       "market_code": "kg",
-      "candidates_before": 10,
-      "quarantined": 1,
-      "quarantine_reasons": {
-        "JSON_OR_SCHEMA_FRAGMENT_AS_EVENT_TITLE": 1
-      },
-      "same_edition_duplicates_collapsed": 0,
-      "variant_evidence_rows_removed": 0,
-      "variant_sources_sanitized": 0,
-      "candidates_after": 9,
-      "related_rows_removed": 2,
-      "organizers_removed": 1,
-      "evidence_rows_compacted": 11
-    },
-    {
-      "market_code": "kz",
-      "candidates_before": 22,
+      "candidates_before": 9,
       "quarantined": 0,
       "quarantine_reasons": {},
       "same_edition_duplicates_collapsed": 0,
       "variant_evidence_rows_removed": 0,
       "variant_sources_sanitized": 0,
-      "candidates_after": 22,
+      "candidates_after": 9,
       "related_rows_removed": 0,
       "organizers_removed": 0,
-      "evidence_rows_compacted": 209
+      "evidence_rows_compacted": 0
+    },
+    {
+      "market_code": "kz",
+      "candidates_before": 23,
+      "quarantined": 0,
+      "quarantine_reasons": {},
+      "same_edition_duplicates_collapsed": 0,
+      "variant_evidence_rows_removed": 0,
+      "variant_sources_sanitized": 0,
+      "candidates_after": 23,
+      "related_rows_removed": 0,
+      "organizers_removed": 0,
+      "evidence_rows_compacted": 261
     },
     {
       "market_code": "md",
@@ -99,17 +103,17 @@
       "candidates_after": 1,
       "related_rows_removed": 0,
       "organizers_removed": 0,
-      "evidence_rows_compacted": 5
+      "evidence_rows_compacted": 0
     },
     {
       "market_code": "ru",
-      "candidates_before": 7,
+      "candidates_before": 8,
       "quarantined": 0,
       "quarantine_reasons": {},
       "same_edition_duplicates_collapsed": 0,
       "variant_evidence_rows_removed": 0,
       "variant_sources_sanitized": 0,
-      "candidates_after": 7,
+      "candidates_after": 8,
       "related_rows_removed": 0,
       "organizers_removed": 0,
       "evidence_rows_compacted": 0
@@ -154,9 +158,9 @@
       "evidence_rows_compacted": 0
     }
   ],
-  "quarantined_total": 1,
+  "quarantined_total": 0,
   "same_edition_duplicates_collapsed_total": 0,
   "variant_evidence_rows_removed_total": 0,
   "variant_sources_sanitized_total": 0,
-  "evidence_rows_compacted_total": 225
+  "evidence_rows_compacted_total": 261
 }

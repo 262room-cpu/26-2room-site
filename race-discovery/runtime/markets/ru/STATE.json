@@ -1,27 +1,27 @@
 {
   "status": "PASS_WITH_REVIEW_QUEUE",
-  "run_id": "20261207T155432Z",
-  "started_at": "2026-12-07T15:54:32+00:00",
+  "run_id": "20261208T154533Z",
+  "started_at": "2026-12-08T15:45:33+00:00",
   "phase": "DONE",
   "queries_completed": 16,
-  "urls_discovered": 115,
-  "signals_accepted": 47,
+  "urls_discovered": 109,
+  "signals_accepted": 36,
   "urls_checked": 45,
-  "raw_candidates": 1,
-  "finished_at": "2026-12-07T15:55:31+00:00",
+  "raw_candidates": 2,
+  "finished_at": "2026-12-08T15:46:33+00:00",
   "last_summary": {
-    "run_id": "20261207T155432Z",
-    "started_at": "2026-12-07T15:54:32+00:00",
-    "finished_at": "2026-12-07T15:55:31+00:00",
+    "run_id": "20261208T154533Z",
+    "started_at": "2026-12-08T15:45:33+00:00",
+    "finished_at": "2026-12-08T15:46:33+00:00",
     "queries": 16,
-    "search_hits_seen": 86,
-    "search_hits_accepted": 47,
-    "search_hits_rejected": 39,
+    "search_hits_seen": 95,
+    "search_hits_accepted": 36,
+    "search_hits_rejected": 59,
     "page_geo_rejected": 0,
-    "signals": 47,
+    "signals": 36,
     "private_signals": 0,
     "private_inbox_source": "NONE",
-    "urls_discovered": 115,
+    "urls_discovered": 109,
     "urls_checked": 45,
     "hubs_detected": 2,
     "hub_links_discovered": 80,
@@ -29,34 +29,40 @@
     "telegram_messages_seen": 0,
     "telegram_messages_accepted": 0,
     "telegram_external_links": 0,
-    "raw_candidates": 1,
-    "deduplicated_candidates": 1,
+    "raw_candidates": 2,
+    "deduplicated_candidates": 2,
     "duplicates_discarded": 0,
     "quarantined_noise": 0,
-    "new": 0,
+    "new": 1,
     "updated": 0,
     "conflicts": 0,
     "catalog_source": "SUPABASE:ma.26-2room.com/events_with_stats",
     "catalog_events": 114,
     "catalog_relations": {
-      "NOT_IN_APP": 7
+      "NOT_IN_APP": 8
     },
-    "review_list": 7,
+    "review_list": 8,
     "suppressed_already_in_app": 0,
-    "needs_manual_review": 0,
+    "needs_manual_review": 1,
     "status_counts": {
       "UPDATED": 3,
       "VERIFIED": 3,
-      "NEW": 1
+      "NEW": 2
     },
-    "organizer_records": 7,
-    "organizer_new_leads": 0,
+    "organizer_records": 8,
+    "organizer_new_leads": 1,
     "organizer_outreach_ready": 0,
-    "organizer_research_queue": 7,
+    "organizer_research_queue": 8,
     "organizer_contact_status_counts": {
-      "NEEDS_IDENTITY_CHECK": 7
+      "NEEDS_IDENTITY_CHECK": 8
     },
-    "errors": []
+    "errors": [
+      {
+        "phase": "FETCH",
+        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB5Ujl2N0poa1RQUGtJSmlhSjhRMTI1X2k1dlU5MEJ5UVRfOTZNTnUzdlNwODUtWVFDR2pRWXNXSmRGaDREYllLdldRTHFWRVZDdmF0dHkzcEpsTm8?oc=5",
+        "error": "HTTPError: HTTP Error 429: Too Many Requests"
+      }
+    ]
   },
   "catalog_source": "SUPABASE:ma.26-2room.com/events_with_stats",
   "hubs_detected": 2,

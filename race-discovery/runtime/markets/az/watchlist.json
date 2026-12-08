@@ -1,5 +1,15 @@
 {
   "domains": {},
-  "organizers": {},
+  "organizers": {
+    "2f990f440efef08134f2": {
+      "first_seen": "2026-12-08T15:46:56+00:00",
+      "event_ids": [
+        "26ddba95becc8feafa4e"
+      ],
+      "name": "",
+      "instagram": [],
+      "last_checked": "2026-12-08T15:46:56+00:00"
+    }
+  },
   "social_sources": {}
 }
