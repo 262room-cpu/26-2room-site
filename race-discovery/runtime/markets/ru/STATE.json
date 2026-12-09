@@ -1,22 +1,22 @@
 {
   "status": "PASS_WITH_REVIEW_QUEUE",
-  "run_id": "20261208T154533Z",
-  "started_at": "2026-12-08T15:45:33+00:00",
+  "run_id": "20261209T181023Z",
+  "started_at": "2026-12-09T18:10:23+00:00",
   "phase": "DONE",
   "queries_completed": 16,
   "urls_discovered": 109,
   "signals_accepted": 36,
   "urls_checked": 45,
-  "raw_candidates": 2,
-  "finished_at": "2026-12-08T15:46:33+00:00",
+  "raw_candidates": 1,
+  "finished_at": "2026-12-09T18:11:40+00:00",
   "last_summary": {
-    "run_id": "20261208T154533Z",
-    "started_at": "2026-12-08T15:45:33+00:00",
-    "finished_at": "2026-12-08T15:46:33+00:00",
+    "run_id": "20261209T181023Z",
+    "started_at": "2026-12-09T18:10:23+00:00",
+    "finished_at": "2026-12-09T18:11:40+00:00",
     "queries": 16,
-    "search_hits_seen": 95,
+    "search_hits_seen": 100,
     "search_hits_accepted": 36,
-    "search_hits_rejected": 59,
+    "search_hits_rejected": 64,
     "page_geo_rejected": 0,
     "signals": 36,
     "private_signals": 0,
@@ -29,37 +29,37 @@
     "telegram_messages_seen": 0,
     "telegram_messages_accepted": 0,
     "telegram_external_links": 0,
-    "raw_candidates": 2,
-    "deduplicated_candidates": 2,
+    "raw_candidates": 1,
+    "deduplicated_candidates": 1,
     "duplicates_discarded": 0,
-    "quarantined_noise": 0,
-    "new": 1,
+    "quarantined_noise": 1,
+    "new": 0,
     "updated": 0,
     "conflicts": 0,
     "catalog_source": "SUPABASE:ma.26-2room.com/events_with_stats",
     "catalog_events": 114,
     "catalog_relations": {
-      "NOT_IN_APP": 8
+      "NOT_IN_APP": 7
     },
-    "review_list": 8,
+    "review_list": 7,
     "suppressed_already_in_app": 0,
-    "needs_manual_review": 1,
+    "needs_manual_review": 0,
     "status_counts": {
       "UPDATED": 3,
       "VERIFIED": 3,
-      "NEW": 2
+      "NEW": 1
     },
-    "organizer_records": 8,
-    "organizer_new_leads": 1,
+    "organizer_records": 7,
+    "organizer_new_leads": 0,
     "organizer_outreach_ready": 0,
-    "organizer_research_queue": 8,
+    "organizer_research_queue": 7,
     "organizer_contact_status_counts": {
-      "NEEDS_IDENTITY_CHECK": 8
+      "NEEDS_IDENTITY_CHECK": 7
     },
     "errors": [
       {
         "phase": "FETCH",
-        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB5Ujl2N0poa1RQUGtJSmlhSjhRMTI1X2k1dlU5MEJ5UVRfOTZNTnUzdlNwODUtWVFDR2pRWXNXSmRGaDREYllLdldRTHFWRVZDdmF0dHkzcEpsTm8?oc=5",
+        "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxNVFdwNUcyYnRBWm85cE1FeTFMQmNZVkhhY1RqNVBRb0FHRWd4dmlwVkh2cG1fWTRWekw3bEtiUUpkek42c3Q3TnphR3ItRWhBOHRLdTJnOGFMbFRhRHAxMmMwS2dpMGxOSFdMR0dRT2o0ZjNnVmpVSXpJaXA2RExSVWtZYjdXa3MwRFJMcUlBNmViQzc3YmxoeFhCTVhBbUZFWS1hT2YxMmliMDBYTEtxUDNKUmc0eDlKWnoteDBVa09lSmIyaGpXTVJtQUt5ZnBTamFFODhFZG82MENlcFlidGU0RFJyTklNcjZ4ZHlIWDRMMUNqai01N2ZHNXZ4OVhfZ2loZjVR?oc=5",
         "error": "HTTPError: HTTP Error 429: Too Many Requests"
       }
     ]

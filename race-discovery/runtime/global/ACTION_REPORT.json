@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-08T15:47:52+00:00",
+  "generated_at": "2026-12-09T18:14:23+00:00",
   "catalog_connected": true,
   "catalog_note": "READ_ONLY_COMPARISON_ACTIVE",
   "organizer_crm_connected": true,
@@ -10,8 +10,8 @@
     "events_total": 58,
     "event_statuses": {
       "UPDATED": 25,
-      "VERIFIED": 11,
-      "NEW": 16,
+      "VERIFIED": 12,
+      "NEW": 15,
       "CONFLICT": 6
     },
     "catalog_relations": {
@@ -88,7 +88,7 @@
         "source_urls": [
           "https://athletex.kz/competitions/Backyard_Ultra_2026"
         ],
-        "last_checked_at": "2026-12-08T15:44:31+00:00"
+        "last_checked_at": "2026-12-09T18:09:04+00:00"
       },
       {
         "candidate_id": "a43c9dd38e9b1f673bc5",
@@ -148,7 +148,7 @@
         "source_urls": [
           "https://marathon.tj/ru/events/one-run-2026"
         ],
-        "last_checked_at": "2026-12-06T13:50:32+00:00"
+        "last_checked_at": "2026-12-09T18:13:41+00:00"
       },
       {
         "candidate_id": "cf598e75284cde8e59c8",
@@ -168,7 +168,7 @@
         "source_urls": [
           "https://athletex.kz/competitions/HMOskemen2026"
         ],
-        "last_checked_at": "2026-12-08T15:44:31+00:00"
+        "last_checked_at": "2026-12-09T18:09:04+00:00"
       },
       {
         "candidate_id": "05c0ae4fa31f7206f7a4",
@@ -208,7 +208,7 @@
         "source_urls": [
           "https://rwsrun.kz/ru/"
         ],
-        "last_checked_at": "2026-12-08T15:44:31+00:00"
+        "last_checked_at": "2026-12-09T18:09:04+00:00"
       },
       {
         "candidate_id": "0849561b0b34db2d4b75",
@@ -228,7 +228,7 @@
         "source_urls": [
           "https://athletex.kz/competitions/astanatrail26"
         ],
-        "last_checked_at": "2026-12-08T15:44:31+00:00"
+        "last_checked_at": "2026-12-09T18:09:04+00:00"
       },
       {
         "candidate_id": "9a2a780c84859e0f231c",
@@ -248,7 +248,7 @@
         "source_urls": [
           "https://athletex.kz/competitions/KarkyraUltra2026"
         ],
-        "last_checked_at": "2026-12-08T15:44:31+00:00"
+        "last_checked_at": "2026-12-09T18:09:04+00:00"
       },
       {
         "candidate_id": "ab93d88f6744883a7ed9",
@@ -539,7 +539,7 @@
         "source_urls": [
           "https://www.tbilisimarathon.ge/en/index"
         ],
-        "last_checked_at": "2026-12-05T13:36:52+00:00"
+        "last_checked_at": "2026-12-09T18:11:40+00:00"
       },
       {
         "candidate_id": "7cd6c2bef6249b5edc59",
@@ -702,26 +702,6 @@
         "last_checked_at": "2026-12-08T15:44:31+00:00"
       },
       {
-        "candidate_id": "e62ee6c514706c3058e1",
-        "name": "Марафоны 2026–2027 в России и СНГ",
-        "date": "2026-10-31",
-        "city": "Санкт-Петербург",
-        "country": "Russia",
-        "market_code": "ru",
-        "status": "NEW",
-        "confidence": 0.69,
-        "catalog_relation": "NOT_IN_APP",
-        "app_match_id": "43c7bef7-dd26-48b6-b0e1-30b403130580",
-        "app_diffs": [],
-        "organizer": "",
-        "organizer_id": "8708cf48432146e2c4dc",
-        "organizer_contact_status": "NEEDS_IDENTITY_CHECK",
-        "source_urls": [
-          "https://where2run.ru/marathon/"
-        ],
-        "last_checked_at": "2026-12-08T15:45:33+00:00"
-      },
-      {
         "candidate_id": "dca5ae2d062c732a21f3",
         "name": "INDOOR TRIATHLON SERIES (#5)",
         "date": "2026-11-21",
@@ -839,7 +819,27 @@
         "source_urls": [
           "https://marathon.tj/ru/events/one-run-2027"
         ],
-        "last_checked_at": "2026-12-06T13:50:32+00:00"
+        "last_checked_at": "2026-12-09T18:13:41+00:00"
+      },
+      {
+        "candidate_id": "c93d37c6eadfd65502e0",
+        "name": "Pamir Eco-Trail 2027",
+        "date": "2027-06-18",
+        "city": "",
+        "country": "Tajikistan",
+        "market_code": "tj",
+        "status": "VERIFIED",
+        "confidence": 0.86,
+        "catalog_relation": "NOT_IN_APP",
+        "app_match_id": "648319e7-a404-4cb6-8c5a-b236550e6c9b",
+        "app_diffs": [],
+        "organizer": "",
+        "organizer_id": "201b2ab660ea9e3428bc",
+        "organizer_contact_status": "NEEDS_IDENTITY_CHECK",
+        "source_urls": [
+          "https://marathon.tj/ru/events/pamir-eco-trail-2027"
+        ],
+        "last_checked_at": "2026-12-09T18:13:41+00:00"
       },
       {
         "candidate_id": "78cc9e6fca21ef13781e",
@@ -859,7 +859,7 @@
         "source_urls": [
           "https://runc.run/"
         ],
-        "last_checked_at": "2026-12-08T15:45:33+00:00"
+        "last_checked_at": "2026-12-09T18:10:23+00:00"
       },
       {
         "candidate_id": "06a5692ddda3d95611c5",
@@ -883,7 +883,7 @@
           "https://marathon.md/ro/halfmarathon21km",
           "https://marathon.md/ro/marathon10km"
         ],
-        "last_checked_at": "2026-12-06T13:49:15+00:00"
+        "last_checked_at": "2026-12-09T18:11:56+00:00"
       },
       {
         "candidate_id": "51db3d2f3c3be7b5bdce",
@@ -927,7 +927,7 @@
           "https://marathon.md/ro/marathonforall",
           "https://marathon.md/en/marathonforall"
         ],
-        "last_checked_at": "2026-12-06T13:49:15+00:00"
+        "last_checked_at": "2026-12-09T18:11:56+00:00"
       },
       {
         "candidate_id": "20de6ee032c4f48dc208",
@@ -951,7 +951,7 @@
           "https://marathon.md/ru/marathon5km",
           "https://marathon.md/ru/marathonkids"
         ],
-        "last_checked_at": "2026-12-06T13:49:15+00:00"
+        "last_checked_at": "2026-12-09T18:11:56+00:00"
       }
     ],
     "app_changes": [
@@ -979,7 +979,7 @@
         "source_urls": [
           "https://qhm26.athleticfamily.kz/ru"
         ],
-        "last_checked_at": "2026-12-08T15:44:31+00:00"
+        "last_checked_at": "2026-12-09T18:09:04+00:00"
       },
       {
         "candidate_id": "5241a5fed59554dcce89",
@@ -1156,7 +1156,7 @@
           "https://caspian-marathon.kz/ru/users_list?distance=5",
           "https://www.caspian-marathon.kz/ru/calendar"
         ],
-        "last_checked_at": "2026-12-08T15:44:31+00:00"
+        "last_checked_at": "2026-12-09T18:09:04+00:00"
       }
     ],
     "possible_app_matches": [
@@ -1189,7 +1189,7 @@
         "source_urls": [
           "https://athletex.kz/competitions/AmangeldyRace2026"
         ],
-        "last_checked_at": "2026-12-08T15:44:31+00:00"
+        "last_checked_at": "2026-12-09T18:09:04+00:00"
       },
       {
         "candidate_id": "91a5618d9a25e40bc497",
@@ -1225,7 +1225,7 @@
         "source_urls": [
           "https://athletex.kz/competitions/AlpineRace2026"
         ],
-        "last_checked_at": "2026-12-08T15:44:31+00:00"
+        "last_checked_at": "2026-12-09T18:09:04+00:00"
       },
       {
         "candidate_id": "41f381f5b9f3d6e9053c",
@@ -1261,7 +1261,7 @@
         "source_urls": [
           "https://athletex.kz/competitions/rrspring2026"
         ],
-        "last_checked_at": "2026-12-08T15:44:31+00:00"
+        "last_checked_at": "2026-12-09T18:09:04+00:00"
       },
       {
         "candidate_id": "05d499be50f0c73ff51f",
@@ -1297,7 +1297,7 @@
         "source_urls": [
           "https://athletex.kz/competitions/TengriUltra2026"
         ],
-        "last_checked_at": "2026-12-08T15:44:31+00:00"
+        "last_checked_at": "2026-12-09T18:09:04+00:00"
       },
       {
         "candidate_id": "8594284542683da69c00",
@@ -1323,7 +1323,7 @@
         "source_urls": [
           "https://athletex.kz/competitions/racenation2026"
         ],
-        "last_checked_at": "2026-12-08T15:44:31+00:00"
+        "last_checked_at": "2026-12-09T18:09:04+00:00"
       }
     ],
     "conflicts_and_review": [
@@ -1375,7 +1375,7 @@
         "source_urls": [
           "https://qhm26.athleticfamily.kz/ru"
         ],
-        "last_checked_at": "2026-12-08T15:44:31+00:00"
+        "last_checked_at": "2026-12-09T18:09:04+00:00"
       },
       {
         "candidate_id": "00317196b5ee669a0850",
@@ -1440,7 +1440,7 @@
           "https://caspian-marathon.kz/ru/users_list?distance=5",
           "https://www.caspian-marathon.kz/ru/calendar"
         ],
-        "last_checked_at": "2026-12-08T15:44:31+00:00"
+        "last_checked_at": "2026-12-09T18:09:04+00:00"
       },
       {
         "candidate_id": "06a5692ddda3d95611c5",
@@ -1464,7 +1464,7 @@
           "https://marathon.md/ro/halfmarathon21km",
           "https://marathon.md/ro/marathon10km"
         ],
-        "last_checked_at": "2026-12-06T13:49:15+00:00"
+        "last_checked_at": "2026-12-09T18:11:56+00:00"
       },
       {
         "candidate_id": "20de6ee032c4f48dc208",
@@ -1488,7 +1488,7 @@
           "https://marathon.md/ru/marathon5km",
           "https://marathon.md/ru/marathonkids"
         ],
-        "last_checked_at": "2026-12-06T13:49:15+00:00"
+        "last_checked_at": "2026-12-09T18:11:56+00:00"
       }
     ],
     "cancelled_and_postponed": [],
@@ -2632,50 +2632,6 @@
         "last_contacted_at": "",
         "source_urls": [
           "https://probeg.org/races/region_group/46,47/date_region/2/"
-        ]
-      },
-      {
-        "global_organizer_id": "62e55e7725419209b6ee",
-        "organizer_id": "8708cf48432146e2c4dc",
-        "name": "",
-        "display_name": "Неустановленный организатор — Марафоны 2026–2027 в России и СНГ",
-        "identity_status": "UNRESOLVED",
-        "contact_status": "NEEDS_IDENTITY_CHECK",
-        "countries": [
-          "Russia"
-        ],
-        "cities": [
-          "Санкт-Петербург"
-        ],
-        "contacts": {
-          "instagram": [],
-          "telegram": [],
-          "whatsapp": [],
-          "email": [],
-          "phone": [],
-          "website": []
-        },
-        "contact_candidates": {
-          "instagram": [],
-          "telegram": [],
-          "whatsapp": [],
-          "email": [],
-          "phone": [],
-          "website": []
-        },
-        "event_ids": [
-          "e62ee6c514706c3058e1"
-        ],
-        "crm_status": "NEW_LEAD",
-        "crm_relation": "CRM_IDENTITY_INSUFFICIENT",
-        "crm_match_id": "",
-        "crm_match_name": "",
-        "crm_match_score": 0.0,
-        "crm_match_reasons": [],
-        "crm_contact_additions": [],
-        "last_contacted_at": "",
-        "source_urls": [
-          "https://where2run.ru/marathon/"
         ]
       },
       {
@@ -4167,6 +4123,62 @@
         "source_urls": [
           "https://marathon.tj/ru/events/one-run-2026"
         ]
+      },
+      {
+        "global_organizer_id": "b856eb82ff399636f2c6",
+        "organizer_id": "6743d54a98bfa7f0d8d5",
+        "name": "",
+        "display_name": "Неустановленный организатор — One Run 2027 — регистрация на забег",
+        "identity_status": "UNRESOLVED",
+        "contact_status": "NEEDS_IDENTITY_CHECK",
+        "countries": [
+          "Tajikistan"
+        ],
+        "cities": [
+          "Душанбе"
+        ],
+        "contacts": {
+          "instagram": [],
+          "telegram": [],
+          "whatsapp": [],
+          "email": [],
+          "phone": [],
+          "website": []
+        },
+        "contact_candidates": {
+          "instagram": [
+            "https://www.instagram.com/marathon.tj/"
+          ],
+          "telegram": [
+            "https://t.me/+992915477878"
+          ],
+          "whatsapp": [
+            "https://wa.me/992915477878"
+          ],
+          "email": [
+            "arm.marathon.tj@gmail.com"
+          ],
+          "phone": [
+            "+992915477878"
+          ],
+          "website": [
+            "https://marathon.tj/ru/events/one-run-2027"
+          ]
+        },
+        "event_ids": [
+          "e50144f8c716e3aa86db"
+        ],
+        "crm_status": "NEW_LEAD",
+        "crm_relation": "CRM_IDENTITY_INSUFFICIENT",
+        "crm_match_id": "",
+        "crm_match_name": "",
+        "crm_match_score": 0.0,
+        "crm_match_reasons": [],
+        "crm_contact_additions": [],
+        "last_contacted_at": "",
+        "source_urls": [
+          "https://marathon.tj/ru/events/one-run-2027"
+        ]
       }
     ],
     "contact_route_identity_pending": [],
@@ -4401,13 +4413,13 @@
       "country": "Kazakhstan",
       "events": 23,
       "organizers": 22,
-      "last_run_id": "20261208T154431Z",
+      "last_run_id": "20261209T180904Z",
       "status": "PASS_WITH_REVIEW_QUEUE",
       "organizer_research": {
         "market_code": "kz",
-        "observed_at": "2026-12-08T15:47:48+00:00",
+        "observed_at": "2026-12-09T18:14:18+00:00",
         "tasks_processed": 5,
-        "search_hits": 17,
+        "search_hits": 16,
         "candidates_found": 0,
         "contacts_promoted": 0,
         "identities_resolved": 0,
@@ -4417,15 +4429,15 @@
     },
     "ru": {
       "country": "Russia",
-      "events": 8,
-      "organizers": 8,
-      "last_run_id": "20261208T154533Z",
+      "events": 7,
+      "organizers": 7,
+      "last_run_id": "20261209T181023Z",
       "status": "PASS_WITH_REVIEW_QUEUE",
       "organizer_research": {
         "market_code": "ru",
-        "observed_at": "2026-12-08T15:47:51+00:00",
+        "observed_at": "2026-12-09T18:14:22+00:00",
         "tasks_processed": 5,
-        "search_hits": 4,
+        "search_hits": 0,
         "candidates_found": 0,
         "contacts_promoted": 0,
         "identities_resolved": 0,
@@ -4441,7 +4453,7 @@
       "status": "PASS_WITH_REVIEW_QUEUE",
       "organizer_research": {
         "market_code": "kg",
-        "observed_at": "2026-12-08T15:47:51+00:00",
+        "observed_at": "2026-12-09T18:14:22+00:00",
         "tasks_processed": 5,
         "search_hits": 0,
         "candidates_found": 0,
@@ -4506,7 +4518,7 @@
       "country": "Georgia",
       "events": 1,
       "organizers": 1,
-      "last_run_id": "20261205T133652Z",
+      "last_run_id": "20261209T181140Z",
       "status": "PASS_WITH_REVIEW_QUEUE",
       "organizer_research": {
         "market_code": "ge",
@@ -4524,11 +4536,11 @@
       "country": "Moldova",
       "events": 8,
       "organizers": 8,
-      "last_run_id": "20261206T134915Z",
+      "last_run_id": "20261209T181156Z",
       "status": "PASS_WITH_REVIEW_QUEUE",
       "organizer_research": {
         "market_code": "md",
-        "observed_at": "2026-12-08T15:47:51+00:00",
+        "observed_at": "2026-12-09T18:14:22+00:00",
         "tasks_processed": 5,
         "search_hits": 0,
         "candidates_found": 0,
@@ -4540,14 +4552,14 @@
     },
     "tj": {
       "country": "Tajikistan",
-      "events": 2,
-      "organizers": 2,
-      "last_run_id": "20261206T135032Z",
+      "events": 3,
+      "organizers": 3,
+      "last_run_id": "20261209T181341Z",
       "status": "PASS_WITH_REVIEW_QUEUE",
       "organizer_research": {
         "market_code": "tj",
-        "observed_at": "2026-12-07T15:57:11+00:00",
-        "tasks_processed": 2,
+        "observed_at": "2026-12-09T18:14:22+00:00",
+        "tasks_processed": 3,
         "search_hits": 0,
         "candidates_found": 0,
         "contacts_promoted": 0,
