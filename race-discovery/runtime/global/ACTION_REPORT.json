@@ -1,51 +1,51 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-10T20:01:21+00:00",
+  "generated_at": "2026-12-11T21:12:51+00:00",
   "catalog_connected": true,
   "catalog_note": "READ_ONLY_COMPARISON_ACTIVE",
   "organizer_crm_connected": true,
   "organizer_crm_source": "PRIVATE_FILE:organizer_crm.json",
   "organizer_crm_note": "READ_ONLY_ORGANIZER_CRM_ACTIVE",
   "counts": {
-    "events_total": 58,
+    "events_total": 56,
     "event_statuses": {
       "UPDATED": 25,
       "VERIFIED": 12,
-      "NEW": 15,
+      "NEW": 13,
       "CONFLICT": 6
     },
     "catalog_relations": {
       "POSSIBLE_APP_MATCH": 5,
-      "NOT_IN_APP": 44,
+      "NOT_IN_APP": 42,
       "ALREADY_IN_APP": 2,
       "IN_APP_CHANGED": 7
     },
-    "events_not_in_app": 44,
+    "events_not_in_app": 42,
     "events_changed_in_app": 7,
     "possible_app_matches": 5,
     "conflicts_or_review": 6,
     "cancelled_or_postponed": 0,
-    "organizers_total": 56,
+    "organizers_total": 54,
     "organizer_identity_statuses": {
       "NAMED": 4,
-      "UNRESOLVED": 52
+      "UNRESOLVED": 50
     },
     "organizer_contact_statuses": {
       "CONTACTS_MISSING": 4,
-      "NEEDS_IDENTITY_CHECK": 52
+      "NEEDS_IDENTITY_CHECK": 50
     },
     "outreach_ready": 0,
     "unknown_organizers_with_contact_route": 0,
     "organizer_crm_relations": {
       "EXISTING_ORGANIZER": 2,
-      "CRM_IDENTITY_INSUFFICIENT": 52,
+      "CRM_IDENTITY_INSUFFICIENT": 50,
       "NEW_ORGANIZER_LEAD": 2
     },
     "organizers_existing_in_crm": 2,
     "organizer_contact_updates_for_crm": 0,
     "possible_organizer_crm_matches": 0,
     "new_organizer_leads": 2,
-    "organizer_crm_identity_insufficient": 52,
+    "organizer_crm_identity_insufficient": 50,
     "crm_can_help_resolve_identity": 0
   },
   "queues": {
@@ -68,7 +68,7 @@
         "source_urls": [
           "https://gov.uz/ru/yoshlar/news/view/143031"
         ],
-        "last_checked_at": "2026-12-07T15:56:31+00:00"
+        "last_checked_at": "2026-12-11T21:11:20+00:00"
       },
       {
         "candidate_id": "db637633c2f26ae9a7ed",
@@ -88,7 +88,7 @@
         "source_urls": [
           "https://athletex.kz/competitions/Backyard_Ultra_2026"
         ],
-        "last_checked_at": "2026-12-10T19:57:07+00:00"
+        "last_checked_at": "2026-12-11T21:09:06+00:00"
       },
       {
         "candidate_id": "a43c9dd38e9b1f673bc5",
@@ -168,7 +168,7 @@
         "source_urls": [
           "https://athletex.kz/competitions/HMOskemen2026"
         ],
-        "last_checked_at": "2026-12-10T19:57:07+00:00"
+        "last_checked_at": "2026-12-11T21:09:06+00:00"
       },
       {
         "candidate_id": "05c0ae4fa31f7206f7a4",
@@ -208,7 +208,7 @@
         "source_urls": [
           "https://rwsrun.kz/ru/"
         ],
-        "last_checked_at": "2026-12-10T19:57:07+00:00"
+        "last_checked_at": "2026-12-11T21:09:06+00:00"
       },
       {
         "candidate_id": "0849561b0b34db2d4b75",
@@ -228,7 +228,7 @@
         "source_urls": [
           "https://athletex.kz/competitions/astanatrail26"
         ],
-        "last_checked_at": "2026-12-10T19:57:07+00:00"
+        "last_checked_at": "2026-12-11T21:09:06+00:00"
       },
       {
         "candidate_id": "9a2a780c84859e0f231c",
@@ -622,46 +622,6 @@
         "last_checked_at": "2026-10-16T09:08:59+00:00"
       },
       {
-        "candidate_id": "8d445087f23de062f7c1",
-        "name": "Марафоны 2026–2027 в России и СНГ",
-        "date": "2026-10-31",
-        "city": "Ереван",
-        "country": "Armenia",
-        "market_code": "am",
-        "status": "NEW",
-        "confidence": 0.69,
-        "catalog_relation": "NOT_IN_APP",
-        "app_match_id": "43c7bef7-dd26-48b6-b0e1-30b403130580",
-        "app_diffs": [],
-        "organizer": "",
-        "organizer_id": "e5653755a1e75656ae24",
-        "organizer_contact_status": "NEEDS_IDENTITY_CHECK",
-        "source_urls": [
-          "https://where2run.ru/marathon/"
-        ],
-        "last_checked_at": "2026-12-08T15:46:33+00:00"
-      },
-      {
-        "candidate_id": "26ddba95becc8feafa4e",
-        "name": "Марафоны 2026–2027 в России и СНГ",
-        "date": "2026-10-31",
-        "city": "",
-        "country": "Azerbaijan",
-        "market_code": "az",
-        "status": "NEW",
-        "confidence": 0.66,
-        "catalog_relation": "NOT_IN_APP",
-        "app_match_id": "ebe1c363-6143-4e46-946c-91db14237884",
-        "app_diffs": [],
-        "organizer": "",
-        "organizer_id": "2f990f440efef08134f2",
-        "organizer_contact_status": "NEEDS_IDENTITY_CHECK",
-        "source_urls": [
-          "https://where2run.ru/marathon/"
-        ],
-        "last_checked_at": "2026-12-08T15:46:56+00:00"
-      },
-      {
         "candidate_id": "17d15d2936f7fae72193",
         "name": "Марафоны 2026–2027 в России и СНГ",
         "date": "2026-10-31",
@@ -859,7 +819,7 @@
         "source_urls": [
           "https://runc.run/"
         ],
-        "last_checked_at": "2026-12-10T19:58:13+00:00"
+        "last_checked_at": "2026-12-11T21:10:16+00:00"
       },
       {
         "candidate_id": "06a5692ddda3d95611c5",
@@ -979,7 +939,7 @@
         "source_urls": [
           "https://qhm26.athleticfamily.kz/ru"
         ],
-        "last_checked_at": "2026-12-10T19:57:07+00:00"
+        "last_checked_at": "2026-12-11T21:09:06+00:00"
       },
       {
         "candidate_id": "5241a5fed59554dcce89",
@@ -1156,7 +1116,7 @@
           "https://caspian-marathon.kz/ru/users_list?distance=5",
           "https://www.caspian-marathon.kz/ru/calendar"
         ],
-        "last_checked_at": "2026-12-10T19:57:07+00:00"
+        "last_checked_at": "2026-12-11T21:09:06+00:00"
       }
     ],
     "possible_app_matches": [
@@ -1189,7 +1149,7 @@
         "source_urls": [
           "https://athletex.kz/competitions/AmangeldyRace2026"
         ],
-        "last_checked_at": "2026-12-10T19:57:07+00:00"
+        "last_checked_at": "2026-12-11T21:09:06+00:00"
       },
       {
         "candidate_id": "91a5618d9a25e40bc497",
@@ -1225,7 +1185,7 @@
         "source_urls": [
           "https://athletex.kz/competitions/AlpineRace2026"
         ],
-        "last_checked_at": "2026-12-10T19:57:07+00:00"
+        "last_checked_at": "2026-12-11T21:09:06+00:00"
       },
       {
         "candidate_id": "41f381f5b9f3d6e9053c",
@@ -1261,7 +1221,7 @@
         "source_urls": [
           "https://athletex.kz/competitions/rrspring2026"
         ],
-        "last_checked_at": "2026-12-10T19:57:07+00:00"
+        "last_checked_at": "2026-12-11T21:09:06+00:00"
       },
       {
         "candidate_id": "05d499be50f0c73ff51f",
@@ -1297,7 +1257,7 @@
         "source_urls": [
           "https://athletex.kz/competitions/TengriUltra2026"
         ],
-        "last_checked_at": "2026-12-10T19:57:07+00:00"
+        "last_checked_at": "2026-12-11T21:09:06+00:00"
       },
       {
         "candidate_id": "8594284542683da69c00",
@@ -1375,7 +1335,7 @@
         "source_urls": [
           "https://qhm26.athleticfamily.kz/ru"
         ],
-        "last_checked_at": "2026-12-10T19:57:07+00:00"
+        "last_checked_at": "2026-12-11T21:09:06+00:00"
       },
       {
         "candidate_id": "00317196b5ee669a0850",
@@ -1440,7 +1400,7 @@
           "https://caspian-marathon.kz/ru/users_list?distance=5",
           "https://www.caspian-marathon.kz/ru/calendar"
         ],
-        "last_checked_at": "2026-12-10T19:57:07+00:00"
+        "last_checked_at": "2026-12-11T21:09:06+00:00"
       },
       {
         "candidate_id": "06a5692ddda3d95611c5",
@@ -3378,92 +3338,6 @@
         ]
       },
       {
-        "global_organizer_id": "623b51216a46ae512396",
-        "organizer_id": "e5653755a1e75656ae24",
-        "name": "",
-        "display_name": "Неустановленный организатор — Марафоны 2026–2027 в России и СНГ",
-        "identity_status": "UNRESOLVED",
-        "contact_status": "NEEDS_IDENTITY_CHECK",
-        "countries": [
-          "Armenia"
-        ],
-        "cities": [
-          "Ереван"
-        ],
-        "contacts": {
-          "instagram": [],
-          "telegram": [],
-          "whatsapp": [],
-          "email": [],
-          "phone": [],
-          "website": []
-        },
-        "contact_candidates": {
-          "instagram": [],
-          "telegram": [],
-          "whatsapp": [],
-          "email": [],
-          "phone": [],
-          "website": []
-        },
-        "event_ids": [
-          "8d445087f23de062f7c1"
-        ],
-        "crm_status": "NEW_LEAD",
-        "crm_relation": "CRM_IDENTITY_INSUFFICIENT",
-        "crm_match_id": "",
-        "crm_match_name": "",
-        "crm_match_score": 0.0,
-        "crm_match_reasons": [],
-        "crm_contact_additions": [],
-        "last_contacted_at": "",
-        "source_urls": [
-          "https://where2run.ru/marathon/"
-        ]
-      },
-      {
-        "global_organizer_id": "501ccbb5a36545a38c4c",
-        "organizer_id": "2f990f440efef08134f2",
-        "name": "",
-        "display_name": "Неустановленный организатор — Марафоны 2026–2027 в России и СНГ",
-        "identity_status": "UNRESOLVED",
-        "contact_status": "NEEDS_IDENTITY_CHECK",
-        "countries": [
-          "Azerbaijan"
-        ],
-        "cities": [],
-        "contacts": {
-          "instagram": [],
-          "telegram": [],
-          "whatsapp": [],
-          "email": [],
-          "phone": [],
-          "website": []
-        },
-        "contact_candidates": {
-          "instagram": [],
-          "telegram": [],
-          "whatsapp": [],
-          "email": [],
-          "phone": [],
-          "website": []
-        },
-        "event_ids": [
-          "26ddba95becc8feafa4e"
-        ],
-        "crm_status": "NEW_LEAD",
-        "crm_relation": "CRM_IDENTITY_INSUFFICIENT",
-        "crm_match_id": "",
-        "crm_match_name": "",
-        "crm_match_score": 0.0,
-        "crm_match_reasons": [],
-        "crm_contact_additions": [],
-        "last_contacted_at": "",
-        "source_urls": [
-          "https://where2run.ru/marathon/"
-        ]
-      },
-      {
         "global_organizer_id": "df2a90c117f6210baec1",
         "organizer_id": "7d529d0dd50d26cf1f61",
         "name": "",
@@ -4179,6 +4053,104 @@
         "source_urls": [
           "https://marathon.tj/ru/events/one-run-2027"
         ]
+      },
+      {
+        "global_organizer_id": "4fe4bb90551b615402c2",
+        "organizer_id": "201b2ab660ea9e3428bc",
+        "name": "",
+        "display_name": "Неустановленный организатор — Pamir Eco-Trail 2027",
+        "identity_status": "UNRESOLVED",
+        "contact_status": "NEEDS_IDENTITY_CHECK",
+        "countries": [
+          "Tajikistan"
+        ],
+        "cities": [],
+        "contacts": {
+          "instagram": [],
+          "telegram": [],
+          "whatsapp": [],
+          "email": [],
+          "phone": [],
+          "website": []
+        },
+        "contact_candidates": {
+          "instagram": [
+            "https://www.instagram.com/marathon.tj/"
+          ],
+          "telegram": [
+            "https://t.me/+992915477878"
+          ],
+          "whatsapp": [
+            "https://wa.me/992915477878"
+          ],
+          "email": [
+            "arm.marathon.tj@gmail.com"
+          ],
+          "phone": [
+            "+992915477878"
+          ],
+          "website": [
+            "https://marathon.tj/ru/events/pamir-eco-trail-2027"
+          ]
+        },
+        "event_ids": [
+          "c93d37c6eadfd65502e0"
+        ],
+        "crm_status": "NEW_LEAD",
+        "crm_relation": "CRM_IDENTITY_INSUFFICIENT",
+        "crm_match_id": "",
+        "crm_match_name": "",
+        "crm_match_score": 0.0,
+        "crm_match_reasons": [],
+        "crm_contact_additions": [],
+        "last_contacted_at": "",
+        "source_urls": [
+          "https://marathon.tj/ru/events/pamir-eco-trail-2027"
+        ]
+      },
+      {
+        "global_organizer_id": "46ebab9ce2fe50b973c0",
+        "organizer_id": "9ddb501a78b802807fe4",
+        "name": "",
+        "display_name": "Неустановленный организатор — Спорт",
+        "identity_status": "UNRESOLVED",
+        "contact_status": "NEEDS_IDENTITY_CHECK",
+        "countries": [
+          "Turkmenistan"
+        ],
+        "cities": [
+          "Туркменбаши"
+        ],
+        "contacts": {
+          "instagram": [],
+          "telegram": [],
+          "whatsapp": [],
+          "email": [],
+          "phone": [],
+          "website": []
+        },
+        "contact_candidates": {
+          "instagram": [],
+          "telegram": [],
+          "whatsapp": [],
+          "email": [],
+          "phone": [],
+          "website": []
+        },
+        "event_ids": [
+          "bb8c385bface50b485e6"
+        ],
+        "crm_status": "NEW_LEAD",
+        "crm_relation": "CRM_IDENTITY_INSUFFICIENT",
+        "crm_match_id": "",
+        "crm_match_name": "",
+        "crm_match_score": 0.0,
+        "crm_match_reasons": [],
+        "crm_contact_additions": [],
+        "last_contacted_at": "",
+        "source_urls": [
+          "https://turkmenistan.gov.tm/ru/razdel/sport/13"
+        ]
       }
     ],
     "contact_route_identity_pending": [],
@@ -4411,13 +4383,13 @@
       "country": "Kazakhstan",
       "events": 23,
       "organizers": 22,
-      "last_run_id": "20261210T195707Z",
+      "last_run_id": "20261211T210906Z",
       "status": "PASS_WITH_REVIEW_QUEUE",
       "organizer_research": {
         "market_code": "kz",
-        "observed_at": "2026-12-10T20:01:18+00:00",
+        "observed_at": "2026-12-11T21:12:47+00:00",
         "tasks_processed": 5,
-        "search_hits": 9,
+        "search_hits": 8,
         "candidates_found": 0,
         "contacts_promoted": 0,
         "identities_resolved": 0,
@@ -4429,11 +4401,11 @@
       "country": "Russia",
       "events": 7,
       "organizers": 7,
-      "last_run_id": "20261210T195813Z",
+      "last_run_id": "20261211T211016Z",
       "status": "PASS_WITH_REVIEW_QUEUE",
       "organizer_research": {
         "market_code": "ru",
-        "observed_at": "2026-12-10T20:01:19+00:00",
+        "observed_at": "2026-12-11T21:12:49+00:00",
         "tasks_processed": 5,
         "search_hits": 0,
         "candidates_found": 0,
@@ -4451,7 +4423,7 @@
       "status": "PASS_WITH_REVIEW_QUEUE",
       "organizer_research": {
         "market_code": "kg",
-        "observed_at": "2026-12-10T20:01:19+00:00",
+        "observed_at": "2026-12-11T21:12:49+00:00",
         "tasks_processed": 5,
         "search_hits": 0,
         "candidates_found": 0,
@@ -4465,7 +4437,7 @@
       "country": "Uzbekistan",
       "events": 1,
       "organizers": 1,
-      "last_run_id": "20261207T155631Z",
+      "last_run_id": "20261211T211120Z",
       "status": "PASS_WITH_REVIEW_QUEUE",
       "organizer_research": {
         "market_code": "uz",
@@ -4480,18 +4452,18 @@
     },
     "am": {
       "country": "Armenia",
-      "events": 1,
-      "organizers": 1,
-      "last_run_id": "20261208T154633Z",
-      "status": "PASS_WITH_REVIEW_QUEUE",
+      "events": 0,
+      "organizers": 0,
+      "last_run_id": "20261211T211154Z",
+      "status": "PASS",
       "organizer_research": {}
     },
     "az": {
       "country": "Azerbaijan",
-      "events": 1,
-      "organizers": 1,
-      "last_run_id": "20261208T154656Z",
-      "status": "PASS_WITH_REVIEW_QUEUE",
+      "events": 0,
+      "organizers": 0,
+      "last_run_id": "20261211T211219Z",
+      "status": "PASS",
       "organizer_research": {}
     },
     "by": {
@@ -4538,7 +4510,7 @@
       "status": "PASS_WITH_REVIEW_QUEUE",
       "organizer_research": {
         "market_code": "md",
-        "observed_at": "2026-12-10T20:01:19+00:00",
+        "observed_at": "2026-12-11T21:12:49+00:00",
         "tasks_processed": 5,
         "search_hits": 0,
         "candidates_found": 0,
@@ -4556,9 +4528,9 @@
       "status": "PASS_WITH_REVIEW_QUEUE",
       "organizer_research": {
         "market_code": "tj",
-        "observed_at": "2026-12-10T20:01:19+00:00",
+        "observed_at": "2026-12-11T21:12:49+00:00",
         "tasks_processed": 3,
-        "search_hits": 8,
+        "search_hits": 9,
         "candidates_found": 0,
         "contacts_promoted": 0,
         "identities_resolved": 0,
