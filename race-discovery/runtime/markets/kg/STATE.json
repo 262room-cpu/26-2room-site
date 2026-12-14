@@ -1,28 +1,28 @@
 {
   "status": "PASS_WITH_REVIEW_QUEUE",
-  "run_id": "20261210T200036Z",
-  "started_at": "2026-12-10T20:00:36+00:00",
+  "run_id": "20261214T212105Z",
+  "started_at": "2026-12-14T21:21:05+00:00",
   "phase": "DONE",
   "queries_completed": 16,
   "urls_discovered": 30,
-  "signals_accepted": 32,
-  "urls_checked": 27,
+  "signals_accepted": 30,
+  "urls_checked": 29,
   "raw_candidates": 2,
-  "finished_at": "2026-12-10T20:01:17+00:00",
+  "finished_at": "2026-12-14T21:21:41+00:00",
   "last_summary": {
-    "run_id": "20261210T200036Z",
-    "started_at": "2026-12-10T20:00:36+00:00",
-    "finished_at": "2026-12-10T20:01:17+00:00",
+    "run_id": "20261214T212105Z",
+    "started_at": "2026-12-14T21:21:05+00:00",
+    "finished_at": "2026-12-14T21:21:41+00:00",
     "queries": 16,
-    "search_hits_seen": 94,
-    "search_hits_accepted": 32,
-    "search_hits_rejected": 62,
+    "search_hits_seen": 96,
+    "search_hits_accepted": 30,
+    "search_hits_rejected": 66,
     "page_geo_rejected": 0,
-    "signals": 32,
+    "signals": 30,
     "private_signals": 0,
     "private_inbox_source": "NONE",
     "urls_discovered": 30,
-    "urls_checked": 27,
+    "urls_checked": 29,
     "hubs_detected": 1,
     "hub_links_discovered": 4,
     "telegram_feeds": 0,
@@ -37,7 +37,7 @@
     "updated": 0,
     "conflicts": 0,
     "catalog_source": "SUPABASE:ma.26-2room.com/events_with_stats",
-    "catalog_events": 114,
+    "catalog_events": 133,
     "catalog_relations": {
       "NOT_IN_APP": 10
     },
@@ -58,17 +58,7 @@
     "errors": [
       {
         "phase": "FETCH",
-        "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOTkNVRmFidHNIZ0phcHhVY1ItclJ3ZXZMQW13SjNsb29NVVV1NkVVTl9OMEJCZzIxaDVuQlZtZUh6WWxXemx6RDhaUWhzZGFaMGRXaE1lbTVOVElnQWdWRVg4UGkxNENfd1Izei1Ob1JoOTRYejcxTGxjcEd1V3JTVVRpWFBXYmFsMTF4R0FyeTVWSE0?oc=5",
-        "error": "HTTPError: HTTP Error 429: Too Many Requests"
-      },
-      {
-        "phase": "FETCH",
-        "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNSG5qWlZMUzdyMXlmQXZ2RXc4QTZ4NXFSRUw2aGF1U0RkVzJaVzdnajhlZDZ2QjRKdTBlaVF3LTdfanZSVzE3OTJYRGx0M0NOejVXQ0dGeFZOY3pDbTZxcGdEcUIzQzIteGlTaDZzdFVDNVNUSGlYQmIteU9hRXU2Y2lBZmI?oc=5",
-        "error": "HTTPError: HTTP Error 429: Too Many Requests"
-      },
-      {
-        "phase": "FETCH",
-        "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9ESl9iYWJFUUhXRHJkV0ZCU0puUjA3a3FSMG9uT282Z2JvM2RjTGJvVGtIeXZ3anVXUkpEVXcyYXFhYXhIRDQ0dzJZcVR5V2NsZnc?oc=5",
+        "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQYTZMY2VtZlN1dG1rRmI3STJ3Tl8tbkdjdzB0Z2FtenBhRHVoQUEwLTllVXpkSks5NjNScjJuMHVzcm43bTNTYlptVmw1czEtWnlxUW54eEs0bTY0YWlrNmxHSFFmRDd4UHFQa3RhVGdEczFhWU44YlplcDlwNy1vVFlWVURsQQ?oc=5",
         "error": "HTTPError: HTTP Error 429: Too Many Requests"
       }
     ]

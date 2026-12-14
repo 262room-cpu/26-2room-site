@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-13T19:22:58+00:00",
+  "generated_at": "2026-12-14T21:22:29+00:00",
   "catalog_connected": true,
   "catalog_note": "READ_ONLY_COMPARISON_ACTIVE",
   "organizer_crm_connected": true,
@@ -68,7 +68,7 @@
         "source_urls": [
           "https://gov.uz/ru/yoshlar/news/view/143031"
         ],
-        "last_checked_at": "2026-12-11T21:11:20+00:00"
+        "last_checked_at": "2026-12-14T21:21:41+00:00"
       },
       {
         "candidate_id": "db637633c2f26ae9a7ed",
@@ -88,7 +88,7 @@
         "source_urls": [
           "https://athletex.kz/competitions/Backyard_Ultra_2026"
         ],
-        "last_checked_at": "2026-12-13T19:18:56+00:00"
+        "last_checked_at": "2026-12-14T21:19:13+00:00"
       },
       {
         "candidate_id": "a43c9dd38e9b1f673bc5",
@@ -168,7 +168,7 @@
         "source_urls": [
           "https://athletex.kz/competitions/HMOskemen2026"
         ],
-        "last_checked_at": "2026-12-13T19:18:56+00:00"
+        "last_checked_at": "2026-12-14T21:19:13+00:00"
       },
       {
         "candidate_id": "05c0ae4fa31f7206f7a4",
@@ -208,7 +208,7 @@
         "source_urls": [
           "https://rwsrun.kz/ru/"
         ],
-        "last_checked_at": "2026-12-13T19:18:56+00:00"
+        "last_checked_at": "2026-12-14T21:19:13+00:00"
       },
       {
         "candidate_id": "0849561b0b34db2d4b75",
@@ -228,7 +228,7 @@
         "source_urls": [
           "https://athletex.kz/competitions/astanatrail26"
         ],
-        "last_checked_at": "2026-12-13T19:18:56+00:00"
+        "last_checked_at": "2026-12-14T21:19:13+00:00"
       },
       {
         "candidate_id": "9a2a780c84859e0f231c",
@@ -248,7 +248,7 @@
         "source_urls": [
           "https://athletex.kz/competitions/KarkyraUltra2026"
         ],
-        "last_checked_at": "2026-12-13T19:18:56+00:00"
+        "last_checked_at": "2026-12-14T21:19:13+00:00"
       },
       {
         "candidate_id": "ab93d88f6744883a7ed9",
@@ -591,7 +591,7 @@
         "status": "NEW",
         "confidence": 0.84,
         "catalog_relation": "NOT_IN_APP",
-        "app_match_id": "43c7bef7-dd26-48b6-b0e1-30b403130580",
+        "app_match_id": "0c745d01-e618-44bf-b328-ee2e022e6e2f",
         "app_diffs": [],
         "organizer": "",
         "organizer_id": "7bf2dc73ee04a4a0dec8",
@@ -684,7 +684,7 @@
       {
         "candidate_id": "dc11ca2ba4450cc7971f",
         "name": "Все материалы",
-        "date": "2026-12-10",
+        "date": "2026-12-14",
         "city": "Астана",
         "country": "Kazakhstan",
         "market_code": "kz",
@@ -699,7 +699,7 @@
         "source_urls": [
           "https://www.gov.kz/memleket/entities/astana/press/news?lang=ru"
         ],
-        "last_checked_at": "2026-12-10T19:57:07+00:00"
+        "last_checked_at": "2026-12-14T21:19:13+00:00"
       },
       {
         "candidate_id": "86450c4fd0a687295f0a",
@@ -719,7 +719,7 @@
         "source_urls": [
           "http://triathlon.kg/events/indoor-triathlon-2026"
         ],
-        "last_checked_at": "2026-12-10T20:00:36+00:00"
+        "last_checked_at": "2026-12-14T21:21:05+00:00"
       },
       {
         "candidate_id": "ef7b2070358759b58823",
@@ -800,7 +800,7 @@
         "source_urls": [
           "https://runc.run/"
         ],
-        "last_checked_at": "2026-12-13T19:20:04+00:00"
+        "last_checked_at": "2026-12-14T21:20:12+00:00"
       },
       {
         "candidate_id": "06a5692ddda3d95611c5",
@@ -920,7 +920,7 @@
         "source_urls": [
           "https://qhm26.athleticfamily.kz/ru"
         ],
-        "last_checked_at": "2026-12-13T19:18:56+00:00"
+        "last_checked_at": "2026-12-14T21:19:13+00:00"
       },
       {
         "candidate_id": "5241a5fed59554dcce89",
@@ -1005,7 +1005,7 @@
           "https://athletex.kz/competitions/calendar",
           "https://athletex.kz/competitions/SalomonTrail2026"
         ],
-        "last_checked_at": "2026-12-13T19:18:56+00:00"
+        "last_checked_at": "2026-12-14T21:19:13+00:00"
       },
       {
         "candidate_id": "05850758ebc06baf087f",
@@ -1097,7 +1097,7 @@
           "https://caspian-marathon.kz/ru/users_list?distance=5",
           "https://www.caspian-marathon.kz/ru/calendar"
         ],
-        "last_checked_at": "2026-12-13T19:18:56+00:00"
+        "last_checked_at": "2026-12-14T21:19:13+00:00"
       }
     ],
     "possible_app_matches": [
@@ -1130,7 +1130,7 @@
         "source_urls": [
           "https://athletex.kz/competitions/AmangeldyRace2026"
         ],
-        "last_checked_at": "2026-12-13T19:18:56+00:00"
+        "last_checked_at": "2026-12-14T21:19:13+00:00"
       },
       {
         "candidate_id": "91a5618d9a25e40bc497",
@@ -1166,7 +1166,7 @@
         "source_urls": [
           "https://athletex.kz/competitions/AlpineRace2026"
         ],
-        "last_checked_at": "2026-12-13T19:18:56+00:00"
+        "last_checked_at": "2026-12-14T21:19:13+00:00"
       },
       {
         "candidate_id": "41f381f5b9f3d6e9053c",
@@ -1202,7 +1202,7 @@
         "source_urls": [
           "https://athletex.kz/competitions/rrspring2026"
         ],
-        "last_checked_at": "2026-12-13T19:18:56+00:00"
+        "last_checked_at": "2026-12-14T21:19:13+00:00"
       },
       {
         "candidate_id": "05d499be50f0c73ff51f",
@@ -1238,7 +1238,7 @@
         "source_urls": [
           "https://athletex.kz/competitions/TengriUltra2026"
         ],
-        "last_checked_at": "2026-12-13T19:18:56+00:00"
+        "last_checked_at": "2026-12-14T21:19:13+00:00"
       },
       {
         "candidate_id": "8594284542683da69c00",
@@ -1264,7 +1264,7 @@
         "source_urls": [
           "https://athletex.kz/competitions/racenation2026"
         ],
-        "last_checked_at": "2026-12-13T19:18:56+00:00"
+        "last_checked_at": "2026-12-14T21:19:13+00:00"
       }
     ],
     "conflicts_and_review": [
@@ -1316,7 +1316,7 @@
         "source_urls": [
           "https://qhm26.athleticfamily.kz/ru"
         ],
-        "last_checked_at": "2026-12-13T19:18:56+00:00"
+        "last_checked_at": "2026-12-14T21:19:13+00:00"
       },
       {
         "candidate_id": "00317196b5ee669a0850",
@@ -1381,7 +1381,7 @@
           "https://caspian-marathon.kz/ru/users_list?distance=5",
           "https://www.caspian-marathon.kz/ru/calendar"
         ],
-        "last_checked_at": "2026-12-13T19:18:56+00:00"
+        "last_checked_at": "2026-12-14T21:19:13+00:00"
       },
       {
         "candidate_id": "06a5692ddda3d95611c5",
@@ -4324,11 +4324,11 @@
       "country": "Kazakhstan",
       "events": 23,
       "organizers": 22,
-      "last_run_id": "20261213T191856Z",
+      "last_run_id": "20261214T211913Z",
       "status": "PASS_WITH_REVIEW_QUEUE",
       "organizer_research": {
         "market_code": "kz",
-        "observed_at": "2026-12-13T19:22:55+00:00",
+        "observed_at": "2026-12-14T21:22:27+00:00",
         "tasks_processed": 5,
         "search_hits": 0,
         "candidates_found": 0,
@@ -4342,11 +4342,11 @@
       "country": "Russia",
       "events": 7,
       "organizers": 7,
-      "last_run_id": "20261213T192004Z",
+      "last_run_id": "20261214T212012Z",
       "status": "PASS_WITH_REVIEW_QUEUE",
       "organizer_research": {
         "market_code": "ru",
-        "observed_at": "2026-12-13T19:22:57+00:00",
+        "observed_at": "2026-12-14T21:22:28+00:00",
         "tasks_processed": 5,
         "search_hits": 0,
         "candidates_found": 0,
@@ -4360,11 +4360,11 @@
       "country": "Kyrgyzstan",
       "events": 9,
       "organizers": 9,
-      "last_run_id": "20261210T200036Z",
+      "last_run_id": "20261214T212105Z",
       "status": "PASS_WITH_REVIEW_QUEUE",
       "organizer_research": {
         "market_code": "kg",
-        "observed_at": "2026-12-13T19:22:57+00:00",
+        "observed_at": "2026-12-14T21:22:28+00:00",
         "tasks_processed": 5,
         "search_hits": 0,
         "candidates_found": 0,
@@ -4378,7 +4378,7 @@
       "country": "Uzbekistan",
       "events": 1,
       "organizers": 1,
-      "last_run_id": "20261211T211120Z",
+      "last_run_id": "20261214T212141Z",
       "status": "PASS_WITH_REVIEW_QUEUE",
       "organizer_research": {
         "market_code": "uz",
@@ -4395,7 +4395,7 @@
       "country": "Armenia",
       "events": 0,
       "organizers": 0,
-      "last_run_id": "20261211T211154Z",
+      "last_run_id": "20261214T212207Z",
       "status": "PASS",
       "organizer_research": {}
     },
@@ -4451,7 +4451,7 @@
       "status": "PASS_WITH_REVIEW_QUEUE",
       "organizer_research": {
         "market_code": "md",
-        "observed_at": "2026-12-13T19:22:57+00:00",
+        "observed_at": "2026-12-14T21:22:28+00:00",
         "tasks_processed": 5,
         "search_hits": 0,
         "candidates_found": 0,
@@ -4469,9 +4469,9 @@
       "status": "PASS_WITH_REVIEW_QUEUE",
       "organizer_research": {
         "market_code": "tj",
-        "observed_at": "2026-12-13T19:22:57+00:00",
+        "observed_at": "2026-12-14T21:22:28+00:00",
         "tasks_processed": 3,
-        "search_hits": 4,
+        "search_hits": 9,
         "candidates_found": 0,
         "contacts_promoted": 0,
         "identities_resolved": 0,
