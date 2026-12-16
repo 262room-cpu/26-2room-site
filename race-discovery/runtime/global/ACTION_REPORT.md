@@ -1,6 +1,6 @@
 # 26.2 ROOM — Race Discovery Action Report
 
-Generated: 2026-12-14T21:22:29+00:00
+Generated: 2026-12-16T00:38:30+00:00
 
 ## Сводка
 
@@ -54,14 +54,14 @@ Generated: 2026-12-14T21:22:29+00:00
 - Salomon Trail 2026 — 2026-10-18 — Алматы, Kazakhstan
 - TURKISTAN MARATHON 2026 — 2026-10-25 — Туркестан, Kazakhstan
 - CITY RUN 2026 — 2026-11-15 — Алматы, Kazakhstan
-- CASPIAN MARATHON — 2027-01-17 — Актау, Kazakhstan
+- CASPIAN MARATHON — 2027-05-02 — Актау, Kazakhstan
 
 ## Конфликты и ручная проверка
 
 - Кишиневский марафон 2026 — 2026-09-13 — Кишинёв, Moldova
 - Qaragandy Half Marathon 2026 — 2026-09-20 — Караганда, Kazakhstan
 - ALMATY MARATHON 2026 — 2026-09-27 — Алматы, Kazakhstan
-- CASPIAN MARATHON — 2027-01-17 — Актау, Kazakhstan
+- CASPIAN MARATHON — 2027-05-02 — Актау, Kazakhstan
 - Chisinau Marathon 2027 — 2027-09-26 — Кишинёв, Moldova
 - Кишиневский марафон 2027 — 2027-09-26 — Кишинёв, Moldova
 
