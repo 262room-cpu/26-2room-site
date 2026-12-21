@@ -12,26 +12,26 @@
   "last_bootstrap_at": "2026-09-10T12:23:53Z",
   "candidate_count": 9,
   "review_queue_count": 3,
-  "run_id": "20261220T101716Z",
-  "started_at": "2026-12-20T10:17:16+00:00",
+  "run_id": "20261221T120628Z",
+  "started_at": "2026-12-21T12:06:28+00:00",
   "queries_completed": 16,
-  "urls_discovered": 51,
+  "urls_discovered": 52,
   "urls_checked": 45,
   "raw_candidates": 10,
-  "finished_at": "2026-12-20T10:18:14+00:00",
+  "finished_at": "2026-12-21T12:07:32+00:00",
   "last_summary": {
-    "run_id": "20261220T101716Z",
-    "started_at": "2026-12-20T10:17:16+00:00",
-    "finished_at": "2026-12-20T10:18:14+00:00",
+    "run_id": "20261221T120628Z",
+    "started_at": "2026-12-21T12:06:28+00:00",
+    "finished_at": "2026-12-21T12:07:32+00:00",
     "queries": 16,
-    "search_hits_seen": 89,
+    "search_hits_seen": 92,
     "search_hits_accepted": 43,
-    "search_hits_rejected": 46,
+    "search_hits_rejected": 49,
     "page_geo_rejected": 0,
     "signals": 43,
     "private_signals": 0,
     "private_inbox_source": "NONE",
-    "urls_discovered": 51,
+    "urls_discovered": 52,
     "urls_checked": 45,
     "hubs_detected": 2,
     "hub_links_discovered": 13,
@@ -49,8 +49,8 @@
     "catalog_source": "SUPABASE:ma.26-2room.com/events_with_stats",
     "catalog_events": 136,
     "catalog_relations": {
-      "POSSIBLE_APP_MATCH": 5,
-      "NOT_IN_APP": 9,
+      "NOT_IN_APP": 10,
+      "POSSIBLE_APP_MATCH": 4,
       "ALREADY_IN_APP": 2,
       "IN_APP_CHANGED": 7
     },
@@ -71,7 +71,13 @@
       "CONTACTS_MISSING": 4,
       "NEEDS_IDENTITY_CHECK": 18
     },
-    "errors": []
+    "errors": [
+      {
+        "phase": "FETCH",
+        "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5yYTdNS1p5alNzUTZGLUt5bWJ4Z0hvQ3htU2dwcVJXbHhObG1WQUVacnNrQ2Z4eUFDY2lBWjBZQ1J4b3RLejljVUw4M0ZhWHNqWHR0cWt3NExrMDV2ajlhOGlwOG91UQ?oc=5",
+        "error": "HTTPError: HTTP Error 429: Too Many Requests"
+      }
+    ]
   },
   "signals_accepted": 43,
   "catalog_source": "SUPABASE:ma.26-2room.com/events_with_stats",
