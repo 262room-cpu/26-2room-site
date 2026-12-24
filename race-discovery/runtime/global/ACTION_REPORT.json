@@ -1,55 +1,75 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-23T11:45:42+00:00",
+  "generated_at": "2026-12-24T11:51:11+00:00",
   "catalog_connected": true,
   "catalog_note": "READ_ONLY_COMPARISON_ACTIVE",
   "organizer_crm_connected": true,
   "organizer_crm_source": "PRIVATE_FILE:organizer_crm.json",
   "organizer_crm_note": "READ_ONLY_ORGANIZER_CRM_ACTIVE",
   "counts": {
-    "events_total": 57,
+    "events_total": 60,
     "event_statuses": {
       "UPDATED": 26,
       "VERIFIED": 12,
-      "NEW": 12,
-      "CONFLICT": 7
+      "NEW": 13,
+      "CONFLICT": 9
     },
     "catalog_relations": {
-      "POSSIBLE_APP_MATCH": 5,
-      "NOT_IN_APP": 43,
+      "NOT_IN_APP": 47,
+      "POSSIBLE_APP_MATCH": 4,
       "ALREADY_IN_APP": 2,
       "IN_APP_CHANGED": 7
     },
-    "events_not_in_app": 43,
+    "events_not_in_app": 47,
     "events_changed_in_app": 7,
-    "possible_app_matches": 5,
-    "conflicts_or_review": 7,
+    "possible_app_matches": 4,
+    "conflicts_or_review": 9,
     "cancelled_or_postponed": 0,
-    "organizers_total": 55,
+    "organizers_total": 58,
     "organizer_identity_statuses": {
       "NAMED": 4,
-      "UNRESOLVED": 51
+      "UNRESOLVED": 54
     },
     "organizer_contact_statuses": {
       "CONTACTS_MISSING": 4,
-      "NEEDS_IDENTITY_CHECK": 51
+      "NEEDS_IDENTITY_CHECK": 54
     },
     "outreach_ready": 0,
     "unknown_organizers_with_contact_route": 0,
     "organizer_crm_relations": {
       "EXISTING_ORGANIZER": 2,
-      "CRM_IDENTITY_INSUFFICIENT": 51,
+      "CRM_IDENTITY_INSUFFICIENT": 54,
       "NEW_ORGANIZER_LEAD": 2
     },
     "organizers_existing_in_crm": 2,
     "organizer_contact_updates_for_crm": 0,
     "possible_organizer_crm_matches": 0,
     "new_organizer_leads": 2,
-    "organizer_crm_identity_insufficient": 51,
+    "organizer_crm_identity_insufficient": 54,
     "crm_can_help_resolve_identity": 0
   },
   "queues": {
     "new_events_not_in_app": [
+      {
+        "candidate_id": "ffb025fc86e974339ab6",
+        "name": "25th Amangeldy Race 2026",
+        "date": "2026-01-17",
+        "city": "Астана",
+        "country": "Kazakhstan",
+        "market_code": "kz",
+        "status": "UPDATED",
+        "confidence": 0.89,
+        "catalog_relation": "NOT_IN_APP",
+        "app_match_id": "e1963fe6-cc04-40b3-a716-7475906d5e32",
+        "app_diffs": [],
+        "organizer": "",
+        "organizer_id": "e1cd17ef203ab0e3431e",
+        "organizer_contact_status": "NEEDS_IDENTITY_CHECK",
+        "source_urls": [
+          "https://athletex.kz/competitions/AmangeldyRace2026"
+        ],
+        "last_checked_at": "2026-12-24T11:46:40+00:00"
+      },
       {
         "candidate_id": "47579f55486d9712a344",
         "name": "VIII Ташкентский международный марафон – 2026",
@@ -88,7 +108,7 @@
         "source_urls": [
           "https://athletex.kz/competitions/Backyard_Ultra_2026"
         ],
-        "last_checked_at": "2026-12-23T11:41:34+00:00"
+        "last_checked_at": "2026-12-24T11:46:40+00:00"
       },
       {
         "candidate_id": "a43c9dd38e9b1f673bc5",
@@ -168,7 +188,7 @@
         "source_urls": [
           "https://athletex.kz/competitions/HMOskemen2026"
         ],
-        "last_checked_at": "2026-12-23T11:41:34+00:00"
+        "last_checked_at": "2026-12-24T11:46:40+00:00"
       },
       {
         "candidate_id": "05c0ae4fa31f7206f7a4",
@@ -208,7 +228,7 @@
         "source_urls": [
           "https://rwsrun.kz/ru/"
         ],
-        "last_checked_at": "2026-12-23T11:41:34+00:00"
+        "last_checked_at": "2026-12-24T11:46:40+00:00"
       },
       {
         "candidate_id": "0849561b0b34db2d4b75",
@@ -228,7 +248,7 @@
         "source_urls": [
           "https://athletex.kz/competitions/astanatrail26"
         ],
-        "last_checked_at": "2026-12-23T11:41:34+00:00"
+        "last_checked_at": "2026-12-24T11:46:40+00:00"
       },
       {
         "candidate_id": "9a2a780c84859e0f231c",
@@ -248,7 +268,7 @@
         "source_urls": [
           "https://athletex.kz/competitions/KarkyraUltra2026"
         ],
-        "last_checked_at": "2026-12-23T11:41:34+00:00"
+        "last_checked_at": "2026-12-24T11:46:40+00:00"
       },
       {
         "candidate_id": "ab93d88f6744883a7ed9",
@@ -684,7 +704,7 @@
       {
         "candidate_id": "dc11ca2ba4450cc7971f",
         "name": "Все материалы",
-        "date": "2026-12-22",
+        "date": "2026-12-24",
         "city": "Астана",
         "country": "Kazakhstan",
         "market_code": "kz",
@@ -699,7 +719,7 @@
         "source_urls": [
           "https://www.gov.kz/memleket/entities/astana/press/news?lang=ru"
         ],
-        "last_checked_at": "2026-12-22T11:53:04+00:00"
+        "last_checked_at": "2026-12-24T11:46:40+00:00"
       },
       {
         "candidate_id": "86450c4fd0a687295f0a",
@@ -719,7 +739,7 @@
         "source_urls": [
           "http://triathlon.kg/events/indoor-triathlon-2026"
         ],
-        "last_checked_at": "2026-12-20T10:20:16+00:00"
+        "last_checked_at": "2026-12-24T11:48:59+00:00"
       },
       {
         "candidate_id": "ef7b2070358759b58823",
@@ -759,11 +779,11 @@
         "source_urls": [
           "https://moscowhalf.runc.run/"
         ],
-        "last_checked_at": "2026-12-23T11:43:01+00:00"
+        "last_checked_at": "2026-12-24T11:47:52+00:00"
       },
       {
         "candidate_id": "03788d88c96a910101ce",
-        "name": "Дуатлон Спринт и Супер Спринт - Кубок города Бишкек.",
+        "name": "Кубок г. Бишкек – Дуатлон (Спринт и Супер Спринт)",
         "date": "2027-05-16",
         "city": "Бишкек",
         "country": "Kyrgyzstan",
@@ -778,9 +798,32 @@
         "organizer_contact_status": "NEEDS_IDENTITY_CHECK",
         "source_urls": [
           "http://triathlon.kg/events/duatlon-sprint-i-super-sprint-kubok-goroda-biskek",
-          "http://triathlon.kg/events/duatlon-na-distanciiu-sprint-i-super-sprint-kubok-goroda-biskek"
+          "http://triathlon.kg/events/duatlon-na-distanciiu-sprint-i-super-sprint-kubok-goroda-biskek",
+          "http://triathlon.kg/events/kubok-g-biskek-duatlon-sprint-i-super-sprint",
+          "http://triathlon.kg/events/kubok-goroda-biskek-duatlon-sprint-i-super-sprint"
         ],
-        "last_checked_at": "2026-12-20T10:20:16+00:00"
+        "last_checked_at": "2026-12-24T11:48:59+00:00"
+      },
+      {
+        "candidate_id": "6ab54358e079088cd4a9",
+        "name": "Кубок города Бишкек по Дуатлону – Эстафета",
+        "date": "2027-05-16",
+        "city": "Бишкек",
+        "country": "Kyrgyzstan",
+        "market_code": "kg",
+        "status": "CONFLICT",
+        "confidence": 0.82,
+        "catalog_relation": "NOT_IN_APP",
+        "app_match_id": "569e6bb1-13c2-44dd-be7a-07a971a7fb46",
+        "app_diffs": [],
+        "organizer": "",
+        "organizer_id": "9fb48dcf6d70a3f1eba2",
+        "organizer_contact_status": "NEEDS_IDENTITY_CHECK",
+        "source_urls": [
+          "http://triathlon.kg/events/kubok-goroda-biskek-po-duatlonu-estafeta",
+          "http://triathlon.kg/events/kubok-g-biskek-po-duatlonu-estafeta"
+        ],
+        "last_checked_at": "2026-12-24T11:48:59+00:00"
       },
       {
         "candidate_id": "e50144f8c716e3aa86db",
@@ -842,6 +885,47 @@
           "https://runc.run/"
         ],
         "last_checked_at": "2026-12-18T10:42:10+00:00"
+      },
+      {
+        "candidate_id": "ab4a17a09b95a8751a5c",
+        "name": "Чемпионат КР по Триатлону (Спринт, Супер Спринт) – Junior, U15",
+        "date": "2027-07-04",
+        "city": "",
+        "country": "Kyrgyzstan",
+        "market_code": "kg",
+        "status": "NEW",
+        "confidence": 0.84,
+        "catalog_relation": "NOT_IN_APP",
+        "app_match_id": "033bf0c4-8204-4e4d-995b-225fd1fe61dc",
+        "app_diffs": [],
+        "organizer": "",
+        "organizer_id": "20a22098cc6eb8ceb254",
+        "organizer_contact_status": "NEEDS_IDENTITY_CHECK",
+        "source_urls": [
+          "http://triathlon.kg/events/cempionat-kr-po-triatlonu-sprint-super-sprint-junior-u15"
+        ],
+        "last_checked_at": "2026-12-24T11:48:59+00:00"
+      },
+      {
+        "candidate_id": "74d767f534859600fe49",
+        "name": "Чемпионат КР по Триатлону (Стандарт/ Дети)",
+        "date": "2027-07-04",
+        "city": "",
+        "country": "Kyrgyzstan",
+        "market_code": "kg",
+        "status": "CONFLICT",
+        "confidence": 0.84,
+        "catalog_relation": "NOT_IN_APP",
+        "app_match_id": "033bf0c4-8204-4e4d-995b-225fd1fe61dc",
+        "app_diffs": [],
+        "organizer": "",
+        "organizer_id": "06db2c6909b957db690a",
+        "organizer_contact_status": "NEEDS_IDENTITY_CHECK",
+        "source_urls": [
+          "http://triathlon.kg/events/cempionat-kr-po-triatlonu-standart-deti",
+          "http://triathlon.kg/events/cempionat-kr-po-triatlonu-age"
+        ],
+        "last_checked_at": "2026-12-24T11:48:59+00:00"
       },
       {
         "candidate_id": "06a5692ddda3d95611c5",
@@ -956,7 +1040,7 @@
           }
         ],
         "organizer": "Управление физической культуры и туризма города Караганды",
-        "organizer_id": "6208d3bd37a83d0d7f8f",
+        "organizer_id": "fc25b4112af248a31941",
         "organizer_contact_status": "CONTACTS_MISSING",
         "source_urls": [
           "https://qhm26.athleticfamily.kz/ru"
@@ -1014,7 +1098,7 @@
           "https://athletex.kz/competitions/calendar",
           "https://athletex.kz/competitions/SalomonTrail2026"
         ],
-        "last_checked_at": "2026-12-23T11:41:34+00:00"
+        "last_checked_at": "2026-12-24T11:46:40+00:00"
       },
       {
         "candidate_id": "05850758ebc06baf087f",
@@ -1035,7 +1119,7 @@
           }
         ],
         "organizer": "Корпоративный фонд «Смелость быть первым»",
-        "organizer_id": "69127d12df7dd2613855",
+        "organizer_id": "dbad1d470c96b22649ce",
         "organizer_contact_status": "CONTACTS_MISSING",
         "source_urls": [
           "https://almaty-marathon.kz/ru/events/turkistan_marathon_2026/",
@@ -1067,7 +1151,7 @@
           }
         ],
         "organizer": "Корпоративный фонд «Смелость быть первым»",
-        "organizer_id": "69127d12df7dd2613855",
+        "organizer_id": "dbad1d470c96b22649ce",
         "organizer_contact_status": "CONTACTS_MISSING",
         "source_urls": [
           "https://almaty-marathon.kz/ru/events",
@@ -1106,7 +1190,7 @@
           "https://caspian-marathon.kz/ru/users_list?distance=5",
           "https://www.caspian-marathon.kz/ru/calendar"
         ],
-        "last_checked_at": "2026-12-23T11:41:34+00:00"
+        "last_checked_at": "2026-12-24T11:46:40+00:00"
       },
       {
         "candidate_id": "00317196b5ee669a0850",
@@ -1127,7 +1211,7 @@
           }
         ],
         "organizer": "Корпоративный фонд «Смелость быть первым»",
-        "organizer_id": "69127d12df7dd2613855",
+        "organizer_id": "dbad1d470c96b22649ce",
         "organizer_contact_status": "CONTACTS_MISSING",
         "source_urls": [
           "https://almaty-marathon.kz/ru/events/almaty_marathon_2026/",
@@ -1138,37 +1222,6 @@
       }
     ],
     "possible_app_matches": [
-      {
-        "candidate_id": "ffb025fc86e974339ab6",
-        "name": "25th Amangeldy Race 2026",
-        "date": "2026-01-17",
-        "city": "Алматы",
-        "country": "Kazakhstan",
-        "market_code": "kz",
-        "status": "UPDATED",
-        "confidence": 0.89,
-        "catalog_relation": "POSSIBLE_APP_MATCH",
-        "app_match_id": "e1963fe6-cc04-40b3-a716-7475906d5e32",
-        "app_diffs": [
-          {
-            "field": "name",
-            "app": "Amangeldy Race",
-            "discovered": "25th Amangeldy Race 2026"
-          },
-          {
-            "field": "date",
-            "app": "2027-01-17",
-            "discovered": "2026-01-17"
-          }
-        ],
-        "organizer": "",
-        "organizer_id": "e1cd17ef203ab0e3431e",
-        "organizer_contact_status": "NEEDS_IDENTITY_CHECK",
-        "source_urls": [
-          "https://athletex.kz/competitions/AmangeldyRace2026"
-        ],
-        "last_checked_at": "2026-12-23T11:41:34+00:00"
-      },
       {
         "candidate_id": "91a5618d9a25e40bc497",
         "name": "Alpine Race 2026",
@@ -1203,7 +1256,7 @@
         "source_urls": [
           "https://athletex.kz/competitions/AlpineRace2026"
         ],
-        "last_checked_at": "2026-12-23T11:41:34+00:00"
+        "last_checked_at": "2026-12-24T11:46:40+00:00"
       },
       {
         "candidate_id": "41f381f5b9f3d6e9053c",
@@ -1239,7 +1292,7 @@
         "source_urls": [
           "https://athletex.kz/competitions/rrspring2026"
         ],
-        "last_checked_at": "2026-12-23T11:41:34+00:00"
+        "last_checked_at": "2026-12-24T11:46:40+00:00"
       },
       {
         "candidate_id": "05d499be50f0c73ff51f",
@@ -1275,7 +1328,7 @@
         "source_urls": [
           "https://athletex.kz/competitions/TengriUltra2026"
         ],
-        "last_checked_at": "2026-12-23T11:41:34+00:00"
+        "last_checked_at": "2026-12-24T11:46:40+00:00"
       },
       {
         "candidate_id": "8594284542683da69c00",
@@ -1301,7 +1354,7 @@
         "source_urls": [
           "https://athletex.kz/competitions/racenation2026"
         ],
-        "last_checked_at": "2026-12-23T11:41:34+00:00"
+        "last_checked_at": "2026-12-24T11:46:40+00:00"
       }
     ],
     "conflicts_and_review": [
@@ -1348,7 +1401,7 @@
           }
         ],
         "organizer": "Управление физической культуры и туризма города Караганды",
-        "organizer_id": "6208d3bd37a83d0d7f8f",
+        "organizer_id": "fc25b4112af248a31941",
         "organizer_contact_status": "CONTACTS_MISSING",
         "source_urls": [
           "https://qhm26.athleticfamily.kz/ru"
@@ -1386,11 +1439,11 @@
           "https://caspian-marathon.kz/ru/users_list?distance=5",
           "https://www.caspian-marathon.kz/ru/calendar"
         ],
-        "last_checked_at": "2026-12-23T11:41:34+00:00"
+        "last_checked_at": "2026-12-24T11:46:40+00:00"
       },
       {
         "candidate_id": "03788d88c96a910101ce",
-        "name": "Дуатлон Спринт и Супер Спринт - Кубок города Бишкек.",
+        "name": "Кубок г. Бишкек – Дуатлон (Спринт и Супер Спринт)",
         "date": "2027-05-16",
         "city": "Бишкек",
         "country": "Kyrgyzstan",
@@ -1405,9 +1458,53 @@
         "organizer_contact_status": "NEEDS_IDENTITY_CHECK",
         "source_urls": [
           "http://triathlon.kg/events/duatlon-sprint-i-super-sprint-kubok-goroda-biskek",
-          "http://triathlon.kg/events/duatlon-na-distanciiu-sprint-i-super-sprint-kubok-goroda-biskek"
+          "http://triathlon.kg/events/duatlon-na-distanciiu-sprint-i-super-sprint-kubok-goroda-biskek",
+          "http://triathlon.kg/events/kubok-g-biskek-duatlon-sprint-i-super-sprint",
+          "http://triathlon.kg/events/kubok-goroda-biskek-duatlon-sprint-i-super-sprint"
         ],
-        "last_checked_at": "2026-12-20T10:20:16+00:00"
+        "last_checked_at": "2026-12-24T11:48:59+00:00"
+      },
+      {
+        "candidate_id": "6ab54358e079088cd4a9",
+        "name": "Кубок города Бишкек по Дуатлону – Эстафета",
+        "date": "2027-05-16",
+        "city": "Бишкек",
+        "country": "Kyrgyzstan",
+        "market_code": "kg",
+        "status": "CONFLICT",
+        "confidence": 0.82,
+        "catalog_relation": "NOT_IN_APP",
+        "app_match_id": "569e6bb1-13c2-44dd-be7a-07a971a7fb46",
+        "app_diffs": [],
+        "organizer": "",
+        "organizer_id": "9fb48dcf6d70a3f1eba2",
+        "organizer_contact_status": "NEEDS_IDENTITY_CHECK",
+        "source_urls": [
+          "http://triathlon.kg/events/kubok-goroda-biskek-po-duatlonu-estafeta",
+          "http://triathlon.kg/events/kubok-g-biskek-po-duatlonu-estafeta"
+        ],
+        "last_checked_at": "2026-12-24T11:48:59+00:00"
+      },
+      {
+        "candidate_id": "74d767f534859600fe49",
+        "name": "Чемпионат КР по Триатлону (Стандарт/ Дети)",
+        "date": "2027-07-04",
+        "city": "",
+        "country": "Kyrgyzstan",
+        "market_code": "kg",
+        "status": "CONFLICT",
+        "confidence": 0.84,
+        "catalog_relation": "NOT_IN_APP",
+        "app_match_id": "033bf0c4-8204-4e4d-995b-225fd1fe61dc",
+        "app_diffs": [],
+        "organizer": "",
+        "organizer_id": "06db2c6909b957db690a",
+        "organizer_contact_status": "NEEDS_IDENTITY_CHECK",
+        "source_urls": [
+          "http://triathlon.kg/events/cempionat-kr-po-triatlonu-standart-deti",
+          "http://triathlon.kg/events/cempionat-kr-po-triatlonu-age"
+        ],
+        "last_checked_at": "2026-12-24T11:48:59+00:00"
       },
       {
         "candidate_id": "06a5692ddda3d95611c5",
@@ -1476,7 +1573,7 @@
           }
         ],
         "organizer": "Корпоративный фонд «Смелость быть первым»",
-        "organizer_id": "69127d12df7dd2613855",
+        "organizer_id": "dbad1d470c96b22649ce",
         "organizer_contact_status": "CONTACTS_MISSING",
         "source_urls": [
           "https://almaty-marathon.kz/ru/events/almaty_marathon_2026/",
@@ -1500,7 +1597,7 @@
           "Kazakhstan"
         ],
         "cities": [
-          "Алматы"
+          "Астана"
         ],
         "contacts": {
           "instagram": [],
@@ -3154,7 +3251,7 @@
         "global_organizer_id": "dd72fc0296892a368706",
         "organizer_id": "9a55dad0ba101360aefd",
         "name": "",
-        "display_name": "Неустановленный организатор — Дуатлон Спринт и Супер Спринт - Кубок города Бишкек.",
+        "display_name": "Неустановленный организатор — Кубок г. Бишкек – Дуатлон (Спринт и Супер Спринт)",
         "identity_status": "UNRESOLVED",
         "contact_status": "NEEDS_IDENTITY_CHECK",
         "countries": [
@@ -3193,7 +3290,9 @@
           ],
           "website": [
             "http://triathlon.kg/events/duatlon-sprint-i-super-sprint-kubok-goroda-biskek",
-            "http://triathlon.kg/events/duatlon-na-distanciiu-sprint-i-super-sprint-kubok-goroda-biskek"
+            "http://triathlon.kg/events/duatlon-na-distanciiu-sprint-i-super-sprint-kubok-goroda-biskek",
+            "http://triathlon.kg/events/kubok-g-biskek-duatlon-sprint-i-super-sprint",
+            "http://triathlon.kg/events/kubok-goroda-biskek-duatlon-sprint-i-super-sprint"
           ]
         },
         "event_ids": [
@@ -3209,7 +3308,71 @@
         "last_contacted_at": "",
         "source_urls": [
           "http://triathlon.kg/events/duatlon-sprint-i-super-sprint-kubok-goroda-biskek",
-          "http://triathlon.kg/events/duatlon-na-distanciiu-sprint-i-super-sprint-kubok-goroda-biskek"
+          "http://triathlon.kg/events/duatlon-na-distanciiu-sprint-i-super-sprint-kubok-goroda-biskek",
+          "http://triathlon.kg/events/kubok-g-biskek-duatlon-sprint-i-super-sprint",
+          "http://triathlon.kg/events/kubok-goroda-biskek-duatlon-sprint-i-super-sprint"
+        ]
+      },
+      {
+        "global_organizer_id": "7a652baa6fbca7b08257",
+        "organizer_id": "9fb48dcf6d70a3f1eba2",
+        "name": "",
+        "display_name": "Неустановленный организатор — Кубок города Бишкек по Дуатлону – Эстафета",
+        "identity_status": "UNRESOLVED",
+        "contact_status": "NEEDS_IDENTITY_CHECK",
+        "countries": [
+          "Kyrgyzstan"
+        ],
+        "cities": [
+          "Бишкек"
+        ],
+        "contacts": {
+          "instagram": [],
+          "telegram": [],
+          "whatsapp": [],
+          "email": [],
+          "phone": [],
+          "website": []
+        },
+        "contact_candidates": {
+          "instagram": [
+            "https://www.instagram.com/triathlon.kg/",
+            "https://www.instagram.com/triathloncenter.kg/",
+            "https://www.instagram.com/bulak.sport/"
+          ],
+          "telegram": [],
+          "whatsapp": [
+            "https://wa.me/996770080108"
+          ],
+          "email": [
+            "triathlon.kg@gmail.com",
+            "office@triathlon.kg",
+            "bulak@2x.jpg",
+            "invite-image@2x.jpg"
+          ],
+          "phone": [
+            "+996770080108",
+            "+996227000180"
+          ],
+          "website": [
+            "http://triathlon.kg/events/kubok-goroda-biskek-po-duatlonu-estafeta",
+            "http://triathlon.kg/events/kubok-g-biskek-po-duatlonu-estafeta"
+          ]
+        },
+        "event_ids": [
+          "6ab54358e079088cd4a9"
+        ],
+        "crm_status": "NEW_LEAD",
+        "crm_relation": "CRM_IDENTITY_INSUFFICIENT",
+        "crm_match_id": "",
+        "crm_match_name": "",
+        "crm_match_score": 0.0,
+        "crm_match_reasons": [],
+        "crm_contact_additions": [],
+        "last_contacted_at": "",
+        "source_urls": [
+          "http://triathlon.kg/events/kubok-goroda-biskek-po-duatlonu-estafeta",
+          "http://triathlon.kg/events/kubok-g-biskek-po-duatlonu-estafeta"
         ]
       },
       {
@@ -3314,6 +3477,124 @@
         "last_contacted_at": "",
         "source_urls": [
           "http://triathlon.kg/events/indoor-triathlon-series-5"
+        ]
+      },
+      {
+        "global_organizer_id": "7412b78a7b4fc4384ceb",
+        "organizer_id": "20a22098cc6eb8ceb254",
+        "name": "",
+        "display_name": "Неустановленный организатор — Чемпионат КР по Триатлону (Спринт, Супер Спринт) – Junior, U15",
+        "identity_status": "UNRESOLVED",
+        "contact_status": "NEEDS_IDENTITY_CHECK",
+        "countries": [
+          "Kyrgyzstan"
+        ],
+        "cities": [],
+        "contacts": {
+          "instagram": [],
+          "telegram": [],
+          "whatsapp": [],
+          "email": [],
+          "phone": [],
+          "website": []
+        },
+        "contact_candidates": {
+          "instagram": [
+            "https://www.instagram.com/triathlon.kg/",
+            "https://www.instagram.com/triathloncenter.kg/",
+            "https://www.instagram.com/bulak.sport/"
+          ],
+          "telegram": [],
+          "whatsapp": [
+            "https://wa.me/996770080108"
+          ],
+          "email": [
+            "triathlon.kg@gmail.com",
+            "office@triathlon.kg",
+            "bulak@2x.jpg",
+            "invite-image@2x.jpg"
+          ],
+          "phone": [
+            "+996770080108",
+            "+996227000180"
+          ],
+          "website": [
+            "http://triathlon.kg/events/cempionat-kr-po-triatlonu-sprint-super-sprint-junior-u15"
+          ]
+        },
+        "event_ids": [
+          "ab4a17a09b95a8751a5c"
+        ],
+        "crm_status": "NEW_LEAD",
+        "crm_relation": "CRM_IDENTITY_INSUFFICIENT",
+        "crm_match_id": "",
+        "crm_match_name": "",
+        "crm_match_score": 0.0,
+        "crm_match_reasons": [],
+        "crm_contact_additions": [],
+        "last_contacted_at": "",
+        "source_urls": [
+          "http://triathlon.kg/events/cempionat-kr-po-triatlonu-sprint-super-sprint-junior-u15"
+        ]
+      },
+      {
+        "global_organizer_id": "946797d3c01140672561",
+        "organizer_id": "06db2c6909b957db690a",
+        "name": "",
+        "display_name": "Неустановленный организатор — Чемпионат КР по Триатлону (Стандарт/ Дети)",
+        "identity_status": "UNRESOLVED",
+        "contact_status": "NEEDS_IDENTITY_CHECK",
+        "countries": [
+          "Kyrgyzstan"
+        ],
+        "cities": [],
+        "contacts": {
+          "instagram": [],
+          "telegram": [],
+          "whatsapp": [],
+          "email": [],
+          "phone": [],
+          "website": []
+        },
+        "contact_candidates": {
+          "instagram": [
+            "https://www.instagram.com/triathlon.kg/",
+            "https://www.instagram.com/triathloncenter.kg/",
+            "https://www.instagram.com/bulak.sport/"
+          ],
+          "telegram": [],
+          "whatsapp": [
+            "https://wa.me/996770080108"
+          ],
+          "email": [
+            "triathlon.kg@gmail.com",
+            "office@triathlon.kg",
+            "bulak@2x.jpg",
+            "invite-image@2x.jpg"
+          ],
+          "phone": [
+            "+996770080108",
+            "+996227000180"
+          ],
+          "website": [
+            "http://triathlon.kg/events/cempionat-kr-po-triatlonu-standart-deti",
+            "http://triathlon.kg/events/cempionat-kr-po-triatlonu-age"
+          ]
+        },
+        "event_ids": [
+          "74d767f534859600fe49"
+        ],
+        "crm_status": "NEW_LEAD",
+        "crm_relation": "CRM_IDENTITY_INSUFFICIENT",
+        "crm_match_id": "",
+        "crm_match_name": "",
+        "crm_match_score": 0.0,
+        "crm_match_reasons": [],
+        "crm_contact_additions": [],
+        "last_contacted_at": "",
+        "source_urls": [
+          "http://triathlon.kg/events/cempionat-kr-po-triatlonu-standart-deti",
+          "http://triathlon.kg/events/cempionat-kr-po-triatlonu-age"
         ]
       },
       {
@@ -4040,174 +4321,6 @@
           "https://marathon.md/ru/marathon5km",
           "https://marathon.md/ru/marathonkids"
         ]
-      },
-      {
-        "global_organizer_id": "e9a2c107157e7e2f6576",
-        "organizer_id": "82aefd6d5e0572ab19af",
-        "name": "",
-        "display_name": "Неустановленный организатор — One Run 2026 — регистрация на забег",
-        "identity_status": "UNRESOLVED",
-        "contact_status": "NEEDS_IDENTITY_CHECK",
-        "countries": [
-          "Tajikistan"
-        ],
-        "cities": [
-          "Душанбе"
-        ],
-        "contacts": {
-          "instagram": [],
-          "telegram": [],
-          "whatsapp": [],
-          "email": [],
-          "phone": [],
-          "website": []
-        },
-        "contact_candidates": {
-          "instagram": [
-            "https://www.instagram.com/marathon.tj/"
-          ],
-          "telegram": [
-            "https://t.me/+992915477878"
-          ],
-          "whatsapp": [
-            "https://wa.me/992915477878"
-          ],
-          "email": [
-            "arm.marathon.tj@gmail.com"
-          ],
-          "phone": [
-            "+992915477878"
-          ],
-          "website": [
-            "https://marathon.tj/ru/events/one-run-2026"
-          ]
-        },
-        "event_ids": [
-          "b59cd6723a1ab4acb21f"
-        ],
-        "crm_status": "NEW_LEAD",
-        "crm_relation": "CRM_IDENTITY_INSUFFICIENT",
-        "crm_match_id": "",
-        "crm_match_name": "",
-        "crm_match_score": 0.0,
-        "crm_match_reasons": [],
-        "crm_contact_additions": [],
-        "last_contacted_at": "",
-        "source_urls": [
-          "https://marathon.tj/ru/events/one-run-2026"
-        ]
-      },
-      {
-        "global_organizer_id": "b856eb82ff399636f2c6",
-        "organizer_id": "6743d54a98bfa7f0d8d5",
-        "name": "",
-        "display_name": "Неустановленный организатор — One Run 2027 — регистрация на забег",
-        "identity_status": "UNRESOLVED",
-        "contact_status": "NEEDS_IDENTITY_CHECK",
-        "countries": [
-          "Tajikistan"
-        ],
-        "cities": [
-          "Душанбе"
-        ],
-        "contacts": {
-          "instagram": [],
-          "telegram": [],
-          "whatsapp": [],
-          "email": [],
-          "phone": [],
-          "website": []
-        },
-        "contact_candidates": {
-          "instagram": [
-            "https://www.instagram.com/marathon.tj/"
-          ],
-          "telegram": [
-            "https://t.me/+992915477878"
-          ],
-          "whatsapp": [
-            "https://wa.me/992915477878"
-          ],
-          "email": [
-            "arm.marathon.tj@gmail.com"
-          ],
-          "phone": [
-            "+992915477878"
-          ],
-          "website": [
-            "https://marathon.tj/ru/events/one-run-2027"
-          ]
-        },
-        "event_ids": [
-          "e50144f8c716e3aa86db"
-        ],
-        "crm_status": "NEW_LEAD",
-        "crm_relation": "CRM_IDENTITY_INSUFFICIENT",
-        "crm_match_id": "",
-        "crm_match_name": "",
-        "crm_match_score": 0.0,
-        "crm_match_reasons": [],
-        "crm_contact_additions": [],
-        "last_contacted_at": "",
-        "source_urls": [
-          "https://marathon.tj/ru/events/one-run-2027"
-        ]
-      },
-      {
-        "global_organizer_id": "4fe4bb90551b615402c2",
-        "organizer_id": "201b2ab660ea9e3428bc",
-        "name": "",
-        "display_name": "Неустановленный организатор — Rabex Pamir Eco-Trail 2027",
-        "identity_status": "UNRESOLVED",
-        "contact_status": "NEEDS_IDENTITY_CHECK",
-        "countries": [
-          "Tajikistan"
-        ],
-        "cities": [],
-        "contacts": {
-          "instagram": [],
-          "telegram": [],
-          "whatsapp": [],
-          "email": [],
-          "phone": [],
-          "website": []
-        },
-        "contact_candidates": {
-          "instagram": [
-            "https://www.instagram.com/marathon.tj/"
-          ],
-          "telegram": [
-            "https://t.me/+992915477878"
-          ],
-          "whatsapp": [
-            "https://wa.me/992915477878"
-          ],
-          "email": [
-            "arm.marathon.tj@gmail.com"
-          ],
-          "phone": [
-            "+992915477878"
-          ],
-          "website": [
-            "https://marathon.tj/ru/events/pamir-eco-trail-2027",
-            "https://marathon.tj/ru/events/rabex-pamir-eco-trail-2027"
-          ]
-        },
-        "event_ids": [
-          "c93d37c6eadfd65502e0"
-        ],
-        "crm_status": "NEW_LEAD",
-        "crm_relation": "CRM_IDENTITY_INSUFFICIENT",
-        "crm_match_id": "",
-        "crm_match_name": "",
-        "crm_match_score": 0.0,
-        "crm_match_reasons": [],
-        "crm_contact_additions": [],
-        "last_contacted_at": "",
-        "source_urls": [
-          "https://marathon.tj/ru/events/pamir-eco-trail-2027",
-          "https://marathon.tj/ru/events/rabex-pamir-eco-trail-2027"
-        ]
       }
     ],
     "contact_route_identity_pending": [],
@@ -4266,17 +4379,17 @@
       },
       {
         "global_organizer_id": "73b8c3a488afbbce5ff5",
-        "organizer_id": "69127d12df7dd2613855",
+        "organizer_id": "dbad1d470c96b22649ce",
         "name": "Корпоративный фонд «Смелость быть первым»",
-        "display_name": "Неустановленный организатор — ALMATY MARATHON 2027",
+        "display_name": "",
         "identity_status": "NAMED",
         "contact_status": "CONTACTS_MISSING",
         "countries": [
           "Kazakhstan"
         ],
         "cities": [
-          "Алматы",
-          "Туркестан"
+          "Туркестан",
+          "Алматы"
         ],
         "contacts": {
           "instagram": [],
@@ -4301,16 +4414,16 @@
           ],
           "phone": [],
           "website": [
-            "https://almaty-marathon.kz/ru/events/almaty_marathon_2027/",
             "https://almaty-marathon.kz/ru/events/turkistan_marathon_2026/",
             "https://almaty-marathon.kz/ru/events/city__run_2026/",
+            "https://almaty-marathon.kz/ru/events/almaty_marathon_2027/",
             "https://almaty-marathon.kz/ru/events/almaty_marathon_2026/"
           ]
         },
         "event_ids": [
-          "00317196b5ee669a0850",
           "05850758ebc06baf087f",
-          "eb67caca3ee984b0394e"
+          "eb67caca3ee984b0394e",
+          "00317196b5ee669a0850"
         ],
         "crm_status": "NEW_LEAD",
         "crm_relation": "EXISTING_ORGANIZER",
@@ -4326,11 +4439,11 @@
         "crm_contact_additions": [],
         "last_contacted_at": "",
         "source_urls": [
-          "https://almaty-marathon.kz/ru/events/almaty_marathon_2027/",
-          "https://almaty-marathon.kz/ru/events/almaty_marathon_2026/",
-          "https://almaty-marathon.kz/ru/events/almaty_marathon_2026/regulation?page=text",
           "https://almaty-marathon.kz/ru/events/turkistan_marathon_2026/",
-          "https://almaty-marathon.kz/ru/events"
+          "https://almaty-marathon.kz/ru/events",
+          "https://almaty-marathon.kz/ru/events/city__run_2026/",
+          "https://almaty-marathon.kz/ru/events/almaty_marathon_2026/",
+          "https://almaty-marathon.kz/ru/events/almaty_marathon_2026/regulation?page=text"
         ]
       }
     ],
@@ -4339,9 +4452,9 @@
     "new_organizer_leads": [
       {
         "global_organizer_id": "08545327492212d28647",
-        "organizer_id": "6208d3bd37a83d0d7f8f",
+        "organizer_id": "fc25b4112af248a31941",
         "name": "Управление физической культуры и туризма города Караганды",
-        "display_name": "Неустановленный организатор — Qaragandy Half Marathon 2026",
+        "display_name": "",
         "identity_status": "NAMED",
         "contact_status": "CONTACTS_MISSING",
         "countries": [
@@ -4364,9 +4477,7 @@
           ],
           "telegram": [],
           "whatsapp": [],
-          "email": [
-            "marzhangul.tr@hotmail.com"
-          ],
+          "email": [],
           "phone": [],
           "website": [
             "https://qhm26.athleticfamily.kz/ru"
@@ -4443,13 +4554,13 @@
       "country": "Kazakhstan",
       "events": 23,
       "organizers": 22,
-      "last_run_id": "20261223T114134Z",
+      "last_run_id": "20261224T114640Z",
       "status": "PASS_WITH_REVIEW_QUEUE",
       "organizer_research": {
         "market_code": "kz",
-        "observed_at": "2026-12-23T11:45:37+00:00",
+        "observed_at": "2026-12-24T11:51:03+00:00",
         "tasks_processed": 5,
-        "search_hits": 21,
+        "search_hits": 26,
         "candidates_found": 0,
         "contacts_promoted": 0,
         "identities_resolved": 0,
@@ -4461,13 +4572,13 @@
       "country": "Russia",
       "events": 8,
       "organizers": 8,
-      "last_run_id": "20261223T114301Z",
+      "last_run_id": "20261224T114752Z",
       "status": "PASS_WITH_REVIEW_QUEUE",
       "organizer_research": {
         "market_code": "ru",
-        "observed_at": "2026-12-23T11:45:40+00:00",
+        "observed_at": "2026-12-24T11:51:09+00:00",
         "tasks_processed": 5,
-        "search_hits": 4,
+        "search_hits": 0,
         "candidates_found": 0,
         "contacts_promoted": 0,
         "identities_resolved": 0,
@@ -4477,15 +4588,15 @@
     },
     "kg": {
       "country": "Kyrgyzstan",
-      "events": 10,
-      "organizers": 10,
-      "last_run_id": "20261220T102016Z",
+      "events": 13,
+      "organizers": 13,
+      "last_run_id": "20261224T114859Z",
       "status": "PASS_WITH_REVIEW_QUEUE",
       "organizer_research": {
         "market_code": "kg",
-        "observed_at": "2026-12-23T11:45:39+00:00",
+        "observed_at": "2026-12-24T11:51:05+00:00",
         "tasks_processed": 5,
-        "search_hits": 0,
+        "search_hits": 1,
         "candidates_found": 0,
         "contacts_promoted": 0,
         "identities_resolved": 0,
@@ -4497,7 +4608,7 @@
       "country": "Uzbekistan",
       "events": 1,
       "organizers": 1,
-      "last_run_id": "20261221T120834Z",
+      "last_run_id": "20261224T115009Z",
       "status": "PASS_WITH_REVIEW_QUEUE",
       "organizer_research": {
         "market_code": "uz",
@@ -4514,7 +4625,7 @@
       "country": "Armenia",
       "events": 0,
       "organizers": 0,
-      "last_run_id": "20261221T120903Z",
+      "last_run_id": "20261224T115040Z",
       "status": "PASS",
       "organizer_research": {}
     },
@@ -4570,7 +4681,7 @@
       "status": "PASS_WITH_REVIEW_QUEUE",
       "organizer_research": {
         "market_code": "md",
-        "observed_at": "2026-12-23T11:45:40+00:00",
+        "observed_at": "2026-12-24T11:51:09+00:00",
         "tasks_processed": 5,
         "search_hits": 0,
         "candidates_found": 0,
@@ -4588,7 +4699,7 @@
       "status": "PASS_WITH_REVIEW_QUEUE",
       "organizer_research": {
         "market_code": "tj",
-        "observed_at": "2026-12-23T11:45:41+00:00",
+        "observed_at": "2026-12-24T11:51:10+00:00",
         "tasks_processed": 3,
         "search_hits": 0,
         "candidates_found": 0,

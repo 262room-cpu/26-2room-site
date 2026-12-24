@@ -10,10 +10,14 @@
         "http://triathlon.kg/events/indoor-triathlon-series-5",
         "http://triathlon.kg/events/cempionat-respubliki-po-duatlonu-2026",
         "http://triathlon.kg/events/duatlon-sprint-i-super-sprint-kubok-goroda-biskek",
-        "http://triathlon.kg/events/duatlon-na-distanciiu-sprint-i-super-sprint-kubok-goroda-biskek"
+        "http://triathlon.kg/events/duatlon-na-distanciiu-sprint-i-super-sprint-kubok-goroda-biskek",
+        "http://triathlon.kg/events/kubok-g-biskek-duatlon-sprint-i-super-sprint",
+        "http://triathlon.kg/events/kubok-goroda-biskek-duatlon-sprint-i-super-sprint",
+        "http://triathlon.kg/events/cempionat-kr-po-akvatlonu-age",
+        "http://triathlon.kg/events/cempionat-kr-po-akvatlonu-super-sprint"
       ],
-      "event_count": 10,
-      "last_checked": "2026-12-20T10:20:16+00:00"
+      "event_count": 14,
+      "last_checked": "2026-12-24T11:48:59+00:00"
     }
   },
   "organizers": {
@@ -36,7 +40,7 @@
       ],
       "name": "",
       "instagram": [],
-      "last_checked": "2026-12-20T10:20:16+00:00"
+      "last_checked": "2026-12-24T11:48:59+00:00"
     },
     "1969edeb0f1e9e66ce22": {
       "first_seen": "2026-09-10T16:41:20+00:00",
@@ -63,7 +67,7 @@
       ],
       "name": "",
       "instagram": [],
-      "last_checked": "2026-12-20T10:20:16+00:00"
+      "last_checked": "2026-12-24T11:48:59+00:00"
     },
     "3f76dccb3af7a9ba5b15": {
       "first_seen": "2026-09-10T17:19:07+00:00",
@@ -72,7 +76,7 @@
       ],
       "name": "",
       "instagram": [],
-      "last_checked": "2026-12-20T10:20:16+00:00"
+      "last_checked": "2026-12-24T11:48:59+00:00"
     },
     "7c0a107ecc4407073dfd": {
       "first_seen": "2026-09-10T17:19:07+00:00",
@@ -81,7 +85,7 @@
       ],
       "name": "",
       "instagram": [],
-      "last_checked": "2026-12-20T10:20:16+00:00"
+      "last_checked": "2026-12-24T11:48:59+00:00"
     },
     "7bf2dc73ee04a4a0dec8": {
       "first_seen": "2026-09-10T17:19:07+00:00",
@@ -90,7 +94,7 @@
       ],
       "name": "",
       "instagram": [],
-      "last_checked": "2026-12-20T10:20:16+00:00"
+      "last_checked": "2026-12-24T11:48:59+00:00"
     },
     "aa3daf236c27005e4934": {
       "first_seen": "2026-09-10T17:19:07+00:00",
@@ -99,7 +103,7 @@
       ],
       "name": "",
       "instagram": [],
-      "last_checked": "2026-12-20T10:20:16+00:00"
+      "last_checked": "2026-12-24T11:48:59+00:00"
     },
     "8cd8cead64bbdfdf132e": {
       "first_seen": "2026-09-11T09:01:55+00:00",
@@ -108,7 +112,7 @@
       ],
       "name": "",
       "instagram": [],
-      "last_checked": "2026-12-20T10:20:16+00:00"
+      "last_checked": "2026-12-24T11:48:59+00:00"
     },
     "ce85e9a74a361db9a4ed": {
       "first_seen": "2026-09-11T09:01:55+00:00",
@@ -117,7 +121,7 @@
       ],
       "name": "",
       "instagram": [],
-      "last_checked": "2026-12-20T10:20:16+00:00"
+      "last_checked": "2026-12-24T11:48:59+00:00"
     },
     "217ff8bf7e372dc6a307": {
       "first_seen": "2026-10-04T10:42:44+00:00",
@@ -126,7 +130,7 @@
       ],
       "name": "",
       "instagram": [],
-      "last_checked": "2026-12-20T10:20:16+00:00"
+      "last_checked": "2026-12-24T11:48:59+00:00"
     },
     "4ede3f5b3ea9901307f1": {
       "first_seen": "2026-10-30T11:00:40+00:00",
@@ -135,7 +139,7 @@
       ],
       "name": "",
       "instagram": [],
-      "last_checked": "2026-12-20T10:20:16+00:00"
+      "last_checked": "2026-12-24T11:48:59+00:00"
     },
     "9a55dad0ba101360aefd": {
       "first_seen": "2026-12-17T11:09:47+00:00",
@@ -144,7 +148,43 @@
       ],
       "name": "",
       "instagram": [],
-      "last_checked": "2026-12-20T10:20:16+00:00"
+      "last_checked": "2026-12-24T11:48:59+00:00"
+    },
+    "9fb48dcf6d70a3f1eba2": {
+      "first_seen": "2026-12-24T11:48:59+00:00",
+      "event_ids": [
+        "6ab54358e079088cd4a9"
+      ],
+      "name": "",
+      "instagram": [],
+      "last_checked": "2026-12-24T11:48:59+00:00"
+    },
+    "1fd6eb76d4b3ba4902ba": {
+      "first_seen": "2026-12-24T11:48:59+00:00",
+      "event_ids": [
+        "19690c7fe31826fb804d"
+      ],
+      "name": "",
+      "instagram": [],
+      "last_checked": "2026-12-24T11:48:59+00:00"
+    },
+    "20a22098cc6eb8ceb254": {
+      "first_seen": "2026-12-24T11:48:59+00:00",
+      "event_ids": [
+        "ab4a17a09b95a8751a5c"
+      ],
+      "name": "",
+      "instagram": [],
+      "last_checked": "2026-12-24T11:48:59+00:00"
+    },
+    "06db2c6909b957db690a": {
+      "first_seen": "2026-12-24T11:48:59+00:00",
+      "event_ids": [
+        "74d767f534859600fe49"
+      ],
+      "name": "",
+      "instagram": [],
+      "last_checked": "2026-12-24T11:48:59+00:00"
     }
   },
   "social_sources": {

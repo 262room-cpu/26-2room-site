@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T11:45:36+00:00",
+  "generated_at": "2026-12-24T11:51:03+00:00",
   "markets": [
     {
       "market_code": "am",
@@ -49,16 +49,19 @@
     },
     {
       "market_code": "kg",
-      "candidates_before": 10,
-      "quarantined": 0,
-      "quarantine_reasons": {},
+      "candidates_before": 15,
+      "quarantined": 2,
+      "quarantine_reasons": {
+        "JSON_OR_SCHEMA_FRAGMENT_AS_EVENT_TITLE": 1,
+        "GENERIC_ORGANIZATION_MULTI_EVENT_MERGE": 1
+      },
       "same_edition_duplicates_collapsed": 0,
       "variant_evidence_rows_removed": 0,
       "variant_sources_sanitized": 0,
-      "candidates_after": 10,
-      "related_rows_removed": 0,
-      "organizers_removed": 0,
-      "evidence_rows_compacted": 0
+      "candidates_after": 13,
+      "related_rows_removed": 5,
+      "organizers_removed": 2,
+      "evidence_rows_compacted": 11
     },
     {
       "market_code": "kz",
@@ -73,7 +76,7 @@
       "candidates_after": 23,
       "related_rows_removed": 2,
       "organizers_removed": 1,
-      "evidence_rows_compacted": 261
+      "evidence_rows_compacted": 255
     },
     {
       "market_code": "md",
@@ -99,7 +102,7 @@
       "candidates_after": 1,
       "related_rows_removed": 0,
       "organizers_removed": 0,
-      "evidence_rows_compacted": 5
+      "evidence_rows_compacted": 0
     },
     {
       "market_code": "ru",
@@ -127,7 +130,7 @@
       "candidates_after": 3,
       "related_rows_removed": 0,
       "organizers_removed": 0,
-      "evidence_rows_compacted": 18
+      "evidence_rows_compacted": 0
     },
     {
       "market_code": "tm",
@@ -156,9 +159,9 @@
       "evidence_rows_compacted": 0
     }
   ],
-  "quarantined_total": 2,
+  "quarantined_total": 4,
   "same_edition_duplicates_collapsed_total": 0,
   "variant_evidence_rows_removed_total": 0,
   "variant_sources_sanitized_total": 0,
-  "evidence_rows_compacted_total": 284
+  "evidence_rows_compacted_total": 266
 }
