@@ -2,7 +2,7 @@
   "domains": {
     "almaty-marathon.kz": {
       "first_seen": "2026-09-10T12:23:53Z",
-      "last_checked": "2026-12-25T11:41:14+00:00",
+      "last_checked": "2026-12-26T11:09:42+00:00",
       "source_urls": [
         "https://almaty-marathon.kz/ru/events/almaty_marathon_2026/",
         "https://almaty-marathon.kz/ru/events/almaty_marathon_2026/regulation?page=text",
@@ -16,7 +16,7 @@
     },
     "athletex.kz": {
       "first_seen": "2026-09-10T12:23:53Z",
-      "last_checked": "2026-12-25T11:41:14+00:00",
+      "last_checked": "2026-12-26T11:09:42+00:00",
       "source_urls": [
         "https://athletex.kz/competitions/rrautumn26",
         "https://athletex.kz/competitions/zhm5",
@@ -36,7 +36,7 @@
     },
     "caspian-marathon.kz": {
       "first_seen": "2026-09-10T12:23:53Z",
-      "last_checked": "2026-12-25T11:41:14+00:00",
+      "last_checked": "2026-12-26T11:09:42+00:00",
       "source_urls": [
         "https://www.caspian-marathon.kz/ru/calendar/?title=CASPIAN_MARATHON_2026_%E2%80%94_bolshe%2C_chem_prosto_zabeg_252",
         "https://caspian-marathon.kz/ru/users_list?distance=5",
@@ -46,7 +46,7 @@
     },
     "qhm26.athleticfamily.kz": {
       "first_seen": "2026-09-10T12:23:53Z",
-      "last_checked": "2026-12-25T11:41:14+00:00",
+      "last_checked": "2026-12-26T11:09:42+00:00",
       "source_urls": [
         "https://qhm26.athleticfamily.kz/ru"
       ],
@@ -54,7 +54,7 @@
     },
     "reg.elordasport.kz": {
       "first_seen": "2026-09-10T12:23:53Z",
-      "last_checked": "2026-12-25T11:41:14+00:00",
+      "last_checked": "2026-12-26T11:09:42+00:00",
       "source_urls": [
         "https://reg.elordasport.kz/ru/events/12sep-jana-men-kuz-run/",
         "https://reg.elordasport.kz/ru/"
@@ -63,7 +63,7 @@
     },
     "gov.kz": {
       "first_seen": "2026-09-10T12:23:53Z",
-      "last_checked": "2026-12-25T11:41:14+00:00",
+      "last_checked": "2026-12-26T11:09:42+00:00",
       "source_urls": [
         "https://www.gov.kz/memleket/entities/astana/press/news/details/1286800",
         "https://www.gov.kz/memleket/entities/astana/press/news?lang=ru"
@@ -76,7 +76,7 @@
         "https://rwsrun.kz/ru/"
       ],
       "event_count": 1,
-      "last_checked": "2026-12-25T11:41:14+00:00"
+      "last_checked": "2026-12-26T11:09:42+00:00"
     }
   },
   "organizers": {
@@ -137,7 +137,7 @@
       ],
       "name": "Дирекция по проведению спортивно-массовых мероприятий акимата города Астаны",
       "instagram": [],
-      "last_checked": "2026-12-25T11:41:14+00:00"
+      "last_checked": "2026-12-26T11:09:42+00:00"
     },
     "dbad1d470c96b22649ce": {
       "first_seen": "2026-09-10T13:51:14+00:00",
@@ -235,7 +235,7 @@
       ],
       "name": "",
       "instagram": [],
-      "last_checked": "2026-12-25T11:41:14+00:00"
+      "last_checked": "2026-12-26T11:09:42+00:00"
     },
     "38fb6af6162ea3e3ee9a": {
       "first_seen": "2026-09-10T16:03:37+00:00",
@@ -244,7 +244,7 @@
       ],
       "name": "",
       "instagram": [],
-      "last_checked": "2026-12-25T11:41:14+00:00"
+      "last_checked": "2026-12-26T11:09:42+00:00"
     },
     "d9bdf9e014705fe8c807": {
       "first_seen": "2026-09-10T16:03:37+00:00",
@@ -253,7 +253,7 @@
       ],
       "name": "",
       "instagram": [],
-      "last_checked": "2026-12-25T11:41:14+00:00"
+      "last_checked": "2026-12-26T11:09:42+00:00"
     },
     "ac9de4a2e71b57f8c7a9": {
       "first_seen": "2026-09-10T16:03:37+00:00",
@@ -262,7 +262,7 @@
       ],
       "name": "",
       "instagram": [],
-      "last_checked": "2026-12-25T11:41:14+00:00"
+      "last_checked": "2026-12-26T11:09:42+00:00"
     },
     "948a1dd53572724d77d7": {
       "first_seen": "2026-09-10T16:03:37+00:00",
@@ -271,7 +271,7 @@
       ],
       "name": "",
       "instagram": [],
-      "last_checked": "2026-12-25T11:41:14+00:00"
+      "last_checked": "2026-12-26T11:09:42+00:00"
     },
     "7d1c2cd37e92e93803e1": {
       "first_seen": "2026-09-10T16:03:37+00:00",
@@ -280,7 +280,7 @@
       ],
       "name": "",
       "instagram": [],
-      "last_checked": "2026-12-25T11:41:14+00:00"
+      "last_checked": "2026-12-26T11:09:42+00:00"
     },
     "a8c0ec955d9d960bf4b9": {
       "first_seen": "2026-09-10T16:03:37+00:00",
@@ -298,7 +298,7 @@
       ],
       "name": "",
       "instagram": [],
-      "last_checked": "2026-12-25T11:41:14+00:00"
+      "last_checked": "2026-12-26T11:09:42+00:00"
     },
     "e29842ef5dadb26b8b14": {
       "first_seen": "2026-09-10T16:03:37+00:00",
@@ -307,7 +307,7 @@
       ],
       "name": "",
       "instagram": [],
-      "last_checked": "2026-12-25T11:41:14+00:00"
+      "last_checked": "2026-12-26T11:09:42+00:00"
     },
     "0e742e28f4a41a058d63": {
       "first_seen": "2026-09-10T16:03:37+00:00",
@@ -316,7 +316,7 @@
       ],
       "name": "",
       "instagram": [],
-      "last_checked": "2026-12-25T11:41:14+00:00"
+      "last_checked": "2026-12-26T11:09:42+00:00"
     },
     "d4482a9bdf442c521134": {
       "first_seen": "2026-09-10T16:03:37+00:00",
@@ -334,7 +334,7 @@
       ],
       "name": "",
       "instagram": [],
-      "last_checked": "2026-12-25T11:41:14+00:00"
+      "last_checked": "2026-12-26T11:09:42+00:00"
     },
     "f6ed2491f5930f3e89da": {
       "first_seen": "2026-09-10T16:03:37+00:00",
@@ -343,7 +343,7 @@
       ],
       "name": "",
       "instagram": [],
-      "last_checked": "2026-12-25T11:41:14+00:00"
+      "last_checked": "2026-12-26T11:09:42+00:00"
     },
     "19f59a8d5fcacc73ed79": {
       "first_seen": "2026-09-10T16:03:37+00:00",
@@ -352,7 +352,7 @@
       ],
       "name": "",
       "instagram": [],
-      "last_checked": "2026-12-25T11:41:14+00:00"
+      "last_checked": "2026-12-26T11:09:42+00:00"
     },
     "fb983a7f73666138902d": {
       "first_seen": "2026-09-10T16:03:37+00:00",
@@ -361,7 +361,7 @@
       ],
       "name": "",
       "instagram": [],
-      "last_checked": "2026-12-25T11:41:14+00:00"
+      "last_checked": "2026-12-26T11:09:42+00:00"
     },
     "daf6eb82fe707922e8e3": {
       "first_seen": "2026-09-10T16:03:37+00:00",
@@ -379,7 +379,7 @@
       ],
       "name": "",
       "instagram": [],
-      "last_checked": "2026-12-25T11:41:14+00:00"
+      "last_checked": "2026-12-26T11:09:42+00:00"
     },
     "209ae7468eb070486e50": {
       "first_seen": "2026-09-10T16:03:37+00:00",
@@ -388,7 +388,7 @@
       ],
       "name": "",
       "instagram": [],
-      "last_checked": "2026-12-25T11:41:14+00:00"
+      "last_checked": "2026-12-26T11:09:42+00:00"
     },
     "6208d3bd37a83d0d7f8f": {
       "first_seen": "2026-09-10T13:51:14+00:00",
@@ -398,7 +398,7 @@
       ],
       "name": "Управление физической культуры и туризма города Караганды",
       "instagram": [],
-      "last_checked": "2026-12-25T11:41:14+00:00"
+      "last_checked": "2026-12-26T11:09:42+00:00"
     },
     "821161d2490427d49f87": {
       "first_seen": "2026-09-10T13:51:14+00:00",
@@ -430,7 +430,7 @@
       ],
       "name": "Корпоративный фонд «Смелость быть первым»",
       "instagram": [],
-      "last_checked": "2026-12-25T11:41:14+00:00"
+      "last_checked": "2026-12-26T11:09:42+00:00"
     },
     "471dff36acb1e2615324": {
       "first_seen": "2026-10-16T09:08:59+00:00",
@@ -439,7 +439,7 @@
       ],
       "name": "",
       "instagram": [],
-      "last_checked": "2026-12-25T11:41:14+00:00"
+      "last_checked": "2026-12-26T11:09:42+00:00"
     },
     "3aa053ccf14aeac6b79c": {
       "first_seen": "2026-11-05T12:35:17+00:00",
@@ -448,7 +448,7 @@
       ],
       "name": "",
       "instagram": [],
-      "last_checked": "2026-12-25T11:41:14+00:00"
+      "last_checked": "2026-12-26T11:09:42+00:00"
     },
     "fc25b4112af248a31941": {
       "first_seen": "2026-09-10T13:51:14+00:00",
@@ -466,7 +466,7 @@
       ],
       "name": "",
       "instagram": [],
-      "last_checked": "2026-12-25T11:41:14+00:00"
+      "last_checked": "2026-12-26T11:09:42+00:00"
     },
     "69127d12df7dd2613855": {
       "first_seen": "2026-09-10T16:03:37+00:00",
@@ -478,7 +478,7 @@
       ],
       "name": "Корпоративный фонд «Смелость быть первым»",
       "instagram": [],
-      "last_checked": "2026-12-23T11:41:34+00:00"
+      "last_checked": "2026-12-26T11:09:42+00:00"
     },
     "5e685f5a0a200e135a6e": {
       "first_seen": "2026-12-22T11:53:04+00:00",
@@ -487,7 +487,7 @@
       ],
       "name": "",
       "instagram": [],
-      "last_checked": "2026-12-25T11:41:14+00:00"
+      "last_checked": "2026-12-26T11:09:42+00:00"
     }
   },
   "social_sources": {

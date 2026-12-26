@@ -6,7 +6,7 @@
         "https://runc.run/"
       ],
       "event_count": 1,
-      "last_checked": "2026-12-25T11:42:22+00:00"
+      "last_checked": "2026-12-26T11:10:53+00:00"
     },
     "aprilrun5km.runc.run": {
       "first_seen": "2026-09-10T15:07:26+00:00",
@@ -14,7 +14,7 @@
         "https://aprilrun5km.runc.run/"
       ],
       "event_count": 1,
-      "last_checked": "2026-12-25T11:42:22+00:00"
+      "last_checked": "2026-12-26T11:10:53+00:00"
     },
     "spbhalf.runc.run": {
       "first_seen": "2026-09-10T15:07:26+00:00",
@@ -22,7 +22,7 @@
         "https://spbhalf.runc.run/"
       ],
       "event_count": 1,
-      "last_checked": "2026-12-25T11:42:22+00:00"
+      "last_checked": "2026-12-26T11:10:53+00:00"
     },
     "moscowmarathon.runc.run": {
       "first_seen": "2026-09-10T15:07:26+00:00",
@@ -30,7 +30,7 @@
         "https://moscowmarathon.runc.run/"
       ],
       "event_count": 1,
-      "last_checked": "2026-12-25T11:42:22+00:00"
+      "last_checked": "2026-12-26T11:10:53+00:00"
     },
     "kids.runc.run": {
       "first_seen": "2026-09-10T15:07:26+00:00",
@@ -38,7 +38,7 @@
         "https://kids.runc.run/"
       ],
       "event_count": 1,
-      "last_checked": "2026-12-25T11:42:22+00:00"
+      "last_checked": "2026-12-26T11:10:53+00:00"
     },
     "results.runc.run": {
       "first_seen": "2026-10-14T09:38:56+00:00",
@@ -48,7 +48,7 @@
         "https://results.runc.run/event/moscow_marathon_42,2km_2026/overview/"
       ],
       "event_count": 3,
-      "last_checked": "2026-12-25T11:42:22+00:00"
+      "last_checked": "2026-12-26T11:10:53+00:00"
     },
     "moscowhalf.runc.run": {
       "first_seen": "2026-12-19T10:13:48+00:00",
@@ -56,7 +56,7 @@
         "https://moscowhalf.runc.run/"
       ],
       "event_count": 1,
-      "last_checked": "2026-12-25T11:42:22+00:00"
+      "last_checked": "2026-12-26T11:10:53+00:00"
     }
   },
   "organizers": {
@@ -85,7 +85,7 @@
       ],
       "name": "",
       "instagram": [],
-      "last_checked": "2026-12-25T11:42:22+00:00"
+      "last_checked": "2026-12-26T11:10:53+00:00"
     },
     "8534f2c99de9c1a8f5a6": {
       "first_seen": "2026-09-10T16:04:43+00:00",
@@ -94,7 +94,7 @@
       ],
       "name": "",
       "instagram": [],
-      "last_checked": "2026-12-25T11:42:22+00:00"
+      "last_checked": "2026-12-26T11:10:53+00:00"
     },
     "a05c16a86ad915b9fef1": {
       "first_seen": "2026-09-10T16:04:43+00:00",
@@ -103,7 +103,7 @@
       ],
       "name": "",
       "instagram": [],
-      "last_checked": "2026-12-25T11:42:22+00:00"
+      "last_checked": "2026-12-26T11:10:53+00:00"
     },
     "13e75c3c5cc48ce35484": {
       "first_seen": "2026-10-14T09:38:56+00:00",
@@ -112,7 +112,7 @@
       ],
       "name": "",
       "instagram": [],
-      "last_checked": "2026-12-25T11:42:22+00:00"
+      "last_checked": "2026-12-26T11:10:53+00:00"
     },
     "c69585b20c312eb57659": {
       "first_seen": "2026-10-14T09:38:56+00:00",
@@ -121,7 +121,7 @@
       ],
       "name": "",
       "instagram": [],
-      "last_checked": "2026-12-25T11:42:22+00:00"
+      "last_checked": "2026-12-26T11:10:53+00:00"
     },
     "3cfeab9931c84e6d9e00": {
       "first_seen": "2026-11-17T13:42:34+00:00",
@@ -130,7 +130,7 @@
       ],
       "name": "",
       "instagram": [],
-      "last_checked": "2026-12-25T11:42:22+00:00"
+      "last_checked": "2026-12-26T11:10:53+00:00"
     },
     "79e949bf4d19492b7b98": {
       "first_seen": "2026-11-24T15:05:19+00:00",
@@ -139,7 +139,7 @@
       ],
       "name": "",
       "instagram": [],
-      "last_checked": "2026-12-25T11:42:22+00:00"
+      "last_checked": "2026-12-26T11:10:53+00:00"
     },
     "8708cf48432146e2c4dc": {
       "first_seen": "2026-12-08T15:45:33+00:00",
@@ -157,7 +157,7 @@
       ],
       "name": "",
       "instagram": [],
-      "last_checked": "2026-12-25T11:42:22+00:00"
+      "last_checked": "2026-12-26T11:10:53+00:00"
     },
     "d2fb642c6acc0f3cc7f5": {
       "first_seen": "2026-12-19T10:13:48+00:00",
@@ -166,7 +166,7 @@
       ],
       "name": "",
       "instagram": [],
-      "last_checked": "2026-12-25T11:42:22+00:00"
+      "last_checked": "2026-12-26T11:10:53+00:00"
     }
   },
   "social_sources": {
