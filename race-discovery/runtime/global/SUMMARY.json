@@ -1,32 +1,32 @@
 {
-  "generated_at": "2026-12-26T11:14:35+00:00",
+  "generated_at": "2026-12-27T11:22:25+00:00",
   "markets": {
     "kz": {
       "country": "Kazakhstan",
       "events": 23,
       "organizers": 22,
-      "last_run_id": "20261226T110942Z",
+      "last_run_id": "20261227T111834Z",
       "status": "PASS_WITH_REVIEW_QUEUE"
     },
     "ru": {
       "country": "Russia",
       "events": 8,
       "organizers": 8,
-      "last_run_id": "20261226T111053Z",
+      "last_run_id": "20261227T111941Z",
       "status": "PASS_WITH_REVIEW_QUEUE"
     },
     "kg": {
       "country": "Kyrgyzstan",
-      "events": 13,
-      "organizers": 13,
-      "last_run_id": "20261224T114859Z",
+      "events": 17,
+      "organizers": 18,
+      "last_run_id": "20261227T112053Z",
       "status": "PASS_WITH_REVIEW_QUEUE"
     },
     "uz": {
       "country": "Uzbekistan",
       "events": 1,
       "organizers": 1,
-      "last_run_id": "20261224T115009Z",
+      "last_run_id": "20261227T112148Z",
       "status": "PASS_WITH_REVIEW_QUEUE"
     },
     "am": {
@@ -82,11 +82,11 @@
       "country": "Mongolia",
       "events": 1,
       "organizers": 1,
-      "last_run_id": "20261223T114525Z",
+      "last_run_id": "20261227T112041Z",
       "status": "PASS_WITH_REVIEW_QUEUE"
     }
   },
-  "global_events": 60,
-  "global_organizers": 58,
+  "global_events": 64,
+  "global_organizers": 62,
   "outreach_ready": 0
 }
