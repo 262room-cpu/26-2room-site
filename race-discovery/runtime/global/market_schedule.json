@@ -1,12 +1,12 @@
 {
   "last_success": {
-    "kz": "2026-12-27T11:19:41+00:00",
-    "ru": "2026-12-27T11:20:41+00:00",
+    "kz": "2026-12-28T13:31:55+00:00",
+    "ru": "2026-12-28T13:32:55+00:00",
     "kg": "2026-12-27T11:21:48+00:00",
     "uz": "2026-12-27T11:22:18+00:00",
-    "am": "2026-12-24T11:51:02+00:00",
-    "az": "2026-12-25T11:43:44+00:00",
-    "by": "2026-12-25T11:44:10+00:00",
+    "am": "2026-12-28T13:33:26+00:00",
+    "az": "2026-12-28T13:33:53+00:00",
+    "by": "2026-12-28T13:34:23+00:00",
     "ge": "2026-12-25T11:44:21+00:00",
     "md": "2026-12-26T11:13:11+00:00",
     "tj": "2026-12-26T11:13:35+00:00",
@@ -14,45 +14,6 @@
     "mn": "2026-12-27T11:20:53+00:00"
   },
   "history": [
-    {
-      "at": "2026-10-28T10:46:34+00:00",
-      "selected": [
-        "kz",
-        "ru",
-        "am",
-        "az",
-        "by"
-      ],
-      "budget_seconds": 1200,
-      "per_market_timeout_seconds": 300,
-      "results": [
-        {
-          "market_code": "kz",
-          "status": "PASS_WITH_REVIEW_QUEUE",
-          "returncode": 0
-        },
-        {
-          "market_code": "ru",
-          "status": "PASS_WITH_REVIEW_QUEUE",
-          "returncode": 0
-        },
-        {
-          "market_code": "am",
-          "status": "PASS",
-          "returncode": 0
-        },
-        {
-          "market_code": "az",
-          "status": "PASS",
-          "returncode": 0
-        },
-        {
-          "market_code": "by",
-          "status": "PASS_WITH_REVIEW_QUEUE",
-          "returncode": 0
-        }
-      ]
-    },
     {
       "at": "2026-10-29T11:04:23+00:00",
       "selected": [
@@ -2349,6 +2310,45 @@
         },
         {
           "market_code": "uz",
+          "status": "PASS_WITH_REVIEW_QUEUE",
+          "returncode": 0
+        }
+      ]
+    },
+    {
+      "at": "2026-12-28T13:34:23+00:00",
+      "selected": [
+        "kz",
+        "ru",
+        "am",
+        "az",
+        "by"
+      ],
+      "budget_seconds": 1200,
+      "per_market_timeout_seconds": 300,
+      "results": [
+        {
+          "market_code": "kz",
+          "status": "PASS_WITH_REVIEW_QUEUE",
+          "returncode": 0
+        },
+        {
+          "market_code": "ru",
+          "status": "PASS_WITH_REVIEW_QUEUE",
+          "returncode": 0
+        },
+        {
+          "market_code": "am",
+          "status": "PASS",
+          "returncode": 0
+        },
+        {
+          "market_code": "az",
+          "status": "PASS",
+          "returncode": 0
+        },
+        {
+          "market_code": "by",
           "status": "PASS_WITH_REVIEW_QUEUE",
           "returncode": 0
         }
