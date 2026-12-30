@@ -1,51 +1,51 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-29T12:58:13+00:00",
+  "generated_at": "2026-12-30T12:08:13+00:00",
   "catalog_connected": true,
   "catalog_note": "READ_ONLY_COMPARISON_ACTIVE",
   "organizer_crm_connected": true,
   "organizer_crm_source": "PRIVATE_FILE:organizer_crm.json",
   "organizer_crm_note": "READ_ONLY_ORGANIZER_CRM_ACTIVE",
   "counts": {
-    "events_total": 64,
+    "events_total": 65,
     "event_statuses": {
       "UPDATED": 26,
       "VERIFIED": 12,
-      "NEW": 17,
+      "NEW": 18,
       "CONFLICT": 9
     },
     "catalog_relations": {
-      "NOT_IN_APP": 51,
+      "NOT_IN_APP": 52,
       "POSSIBLE_APP_MATCH": 4,
       "ALREADY_IN_APP": 2,
       "IN_APP_CHANGED": 7
     },
-    "events_not_in_app": 51,
+    "events_not_in_app": 52,
     "events_changed_in_app": 7,
     "possible_app_matches": 4,
     "conflicts_or_review": 9,
     "cancelled_or_postponed": 0,
-    "organizers_total": 62,
+    "organizers_total": 63,
     "organizer_identity_statuses": {
       "NAMED": 4,
-      "UNRESOLVED": 58
+      "UNRESOLVED": 59
     },
     "organizer_contact_statuses": {
       "CONTACTS_MISSING": 4,
-      "NEEDS_IDENTITY_CHECK": 58
+      "NEEDS_IDENTITY_CHECK": 59
     },
     "outreach_ready": 0,
     "unknown_organizers_with_contact_route": 0,
     "organizer_crm_relations": {
       "EXISTING_ORGANIZER": 2,
-      "CRM_IDENTITY_INSUFFICIENT": 58,
+      "CRM_IDENTITY_INSUFFICIENT": 59,
       "NEW_ORGANIZER_LEAD": 2
     },
     "organizers_existing_in_crm": 2,
     "organizer_contact_updates_for_crm": 0,
     "possible_organizer_crm_matches": 0,
     "new_organizer_leads": 2,
-    "organizer_crm_identity_insufficient": 58,
+    "organizer_crm_identity_insufficient": 59,
     "crm_can_help_resolve_identity": 0
   },
   "queues": {
@@ -68,7 +68,7 @@
         "source_urls": [
           "https://athletex.kz/competitions/AmangeldyRace2026"
         ],
-        "last_checked_at": "2026-12-29T12:53:44+00:00"
+        "last_checked_at": "2026-12-30T12:04:07+00:00"
       },
       {
         "candidate_id": "47579f55486d9712a344",
@@ -108,7 +108,7 @@
         "source_urls": [
           "https://athletex.kz/competitions/Backyard_Ultra_2026"
         ],
-        "last_checked_at": "2026-12-29T12:53:44+00:00"
+        "last_checked_at": "2026-12-30T12:04:07+00:00"
       },
       {
         "candidate_id": "a43c9dd38e9b1f673bc5",
@@ -188,7 +188,7 @@
         "source_urls": [
           "https://athletex.kz/competitions/HMOskemen2026"
         ],
-        "last_checked_at": "2026-12-29T12:53:44+00:00"
+        "last_checked_at": "2026-12-30T12:04:07+00:00"
       },
       {
         "candidate_id": "05c0ae4fa31f7206f7a4",
@@ -208,7 +208,7 @@
         "source_urls": [
           "https://ulaanbaatar.marathon.mn/register"
         ],
-        "last_checked_at": "2026-12-27T11:20:41+00:00"
+        "last_checked_at": "2026-12-30T12:07:05+00:00"
       },
       {
         "candidate_id": "0a9c5d7e66570d2f5fb4",
@@ -228,7 +228,7 @@
         "source_urls": [
           "https://rwsrun.kz/ru/"
         ],
-        "last_checked_at": "2026-12-29T12:53:44+00:00"
+        "last_checked_at": "2026-12-30T12:04:07+00:00"
       },
       {
         "candidate_id": "0849561b0b34db2d4b75",
@@ -248,7 +248,7 @@
         "source_urls": [
           "https://athletex.kz/competitions/astanatrail26"
         ],
-        "last_checked_at": "2026-12-29T12:53:44+00:00"
+        "last_checked_at": "2026-12-30T12:04:07+00:00"
       },
       {
         "candidate_id": "9a2a780c84859e0f231c",
@@ -268,7 +268,7 @@
         "source_urls": [
           "https://athletex.kz/competitions/KarkyraUltra2026"
         ],
-        "last_checked_at": "2026-12-29T12:53:44+00:00"
+        "last_checked_at": "2026-12-30T12:04:07+00:00"
       },
       {
         "candidate_id": "ab93d88f6744883a7ed9",
@@ -779,7 +779,7 @@
         "source_urls": [
           "https://moscowhalf.runc.run/"
         ],
-        "last_checked_at": "2026-12-29T12:54:53+00:00"
+        "last_checked_at": "2026-12-30T12:05:10+00:00"
       },
       {
         "candidate_id": "6ab54358e079088cd4a9",
@@ -800,7 +800,7 @@
           "http://triathlon.kg/events/kubok-goroda-biskek-po-duatlonu-estafeta",
           "http://triathlon.kg/events/kubok-g-biskek-po-duatlonu-estafeta"
         ],
-        "last_checked_at": "2026-12-27T11:20:53+00:00"
+        "last_checked_at": "2026-12-30T12:07:17+00:00"
       },
       {
         "candidate_id": "9675392a44a5ffc93efb",
@@ -820,7 +820,7 @@
         "source_urls": [
           "http://triathlon.kg/events/kubok-g-biskek-duatlon-sprint"
         ],
-        "last_checked_at": "2026-12-27T11:20:53+00:00"
+        "last_checked_at": "2026-12-30T12:07:17+00:00"
       },
       {
         "candidate_id": "03788d88c96a910101ce",
@@ -843,7 +843,7 @@
           "http://triathlon.kg/events/kubok-g-biskek-duatlon-sprint-i-super-sprint",
           "http://triathlon.kg/events/kubok-goroda-biskek-duatlon-sprint-i-super-sprint"
         ],
-        "last_checked_at": "2026-12-27T11:20:53+00:00"
+        "last_checked_at": "2026-12-30T12:07:17+00:00"
       },
       {
         "candidate_id": "e50144f8c716e3aa86db",
@@ -907,6 +907,26 @@
         "last_checked_at": "2026-12-18T10:42:10+00:00"
       },
       {
+        "candidate_id": "95e9db97936c7e1f1c13",
+        "name": "Иссык-Көл Триатлон (Эстафета)",
+        "date": "2027-07-03",
+        "city": "",
+        "country": "Kyrgyzstan",
+        "market_code": "kg",
+        "status": "NEW",
+        "confidence": 0.84,
+        "catalog_relation": "NOT_IN_APP",
+        "app_match_id": "501b645f-425d-4911-a03c-9fd9edf3698b",
+        "app_diffs": [],
+        "organizer": "",
+        "organizer_id": "bdced3ae0a523d381a67",
+        "organizer_contact_status": "NEEDS_IDENTITY_CHECK",
+        "source_urls": [
+          "http://triathlon.kg/events/issyk-kol-triatlon-estafeta"
+        ],
+        "last_checked_at": "2026-12-30T12:07:17+00:00"
+      },
+      {
         "candidate_id": "ab4a17a09b95a8751a5c",
         "name": "Чемпионат КР по Триатлону (Спринт, Супер Спринт) – Junior, U15",
         "date": "2027-07-04",
@@ -924,7 +944,7 @@
         "source_urls": [
           "http://triathlon.kg/events/cempionat-kr-po-triatlonu-sprint-super-sprint-junior-u15"
         ],
-        "last_checked_at": "2026-12-27T11:20:53+00:00"
+        "last_checked_at": "2026-12-30T12:07:17+00:00"
       },
       {
         "candidate_id": "74d767f534859600fe49",
@@ -946,7 +966,7 @@
           "http://triathlon.kg/events/cempionat-kr-po-triatlonu-age",
           "http://triathlon.kg/events/yssyk-kol-triatlon-standart-deti"
         ],
-        "last_checked_at": "2026-12-27T11:20:53+00:00"
+        "last_checked_at": "2026-12-30T12:07:17+00:00"
       },
       {
         "candidate_id": "7a3efb8deca6e3606710",
@@ -966,7 +986,7 @@
         "source_urls": [
           "http://triathlon.kg/events/yssyk-kol-triatlon-ag"
         ],
-        "last_checked_at": "2026-12-27T11:20:53+00:00"
+        "last_checked_at": "2026-12-30T12:07:17+00:00"
       },
       {
         "candidate_id": "19690c7fe31826fb804d",
@@ -986,7 +1006,7 @@
         "source_urls": [
           "http://triathlon.kg/events/yssyk-kol-akvatlon-estafeta-komandnyi-zacet"
         ],
-        "last_checked_at": "2026-12-27T11:20:53+00:00"
+        "last_checked_at": "2026-12-30T12:07:17+00:00"
       },
       {
         "candidate_id": "c8ac4e43b4f0203f4bff",
@@ -1053,28 +1073,6 @@
           "https://marathon.md/en/marathonfunrun"
         ],
         "last_checked_at": "2026-09-16T09:26:00+00:00"
-      },
-      {
-        "candidate_id": "e52d14f188f79943eab1",
-        "name": "Marathon for All 2027",
-        "date": "2027-09-26",
-        "city": "",
-        "country": "Moldova",
-        "market_code": "md",
-        "status": "UPDATED",
-        "confidence": 0.88,
-        "catalog_relation": "NOT_IN_APP",
-        "app_match_id": "658223c7-813a-44d5-be50-337a917b7358",
-        "app_diffs": [],
-        "organizer": "",
-        "organizer_id": "011b2a121afc90615de2",
-        "organizer_contact_status": "NEEDS_IDENTITY_CHECK",
-        "source_urls": [
-          "https://marathon.md/ru/marathonforall",
-          "https://marathon.md/ro/marathonforall",
-          "https://marathon.md/en/marathonforall"
-        ],
-        "last_checked_at": "2026-12-29T12:56:04+00:00"
       }
     ],
     "app_changes": [
@@ -1102,7 +1100,7 @@
         "source_urls": [
           "https://qhm26.athleticfamily.kz/ru"
         ],
-        "last_checked_at": "2026-12-29T12:53:44+00:00"
+        "last_checked_at": "2026-12-30T12:04:07+00:00"
       },
       {
         "candidate_id": "5241a5fed59554dcce89",
@@ -1252,7 +1250,7 @@
           "https://caspian-marathon.kz/ru/users_list?distance=5",
           "https://www.caspian-marathon.kz/ru/calendar"
         ],
-        "last_checked_at": "2026-12-29T12:53:44+00:00"
+        "last_checked_at": "2026-12-30T12:04:07+00:00"
       },
       {
         "candidate_id": "00317196b5ee669a0850",
@@ -1318,7 +1316,7 @@
         "source_urls": [
           "https://athletex.kz/competitions/AlpineRace2026"
         ],
-        "last_checked_at": "2026-12-29T12:53:44+00:00"
+        "last_checked_at": "2026-12-30T12:04:07+00:00"
       },
       {
         "candidate_id": "41f381f5b9f3d6e9053c",
@@ -1354,7 +1352,7 @@
         "source_urls": [
           "https://athletex.kz/competitions/rrspring2026"
         ],
-        "last_checked_at": "2026-12-29T12:53:44+00:00"
+        "last_checked_at": "2026-12-30T12:04:07+00:00"
       },
       {
         "candidate_id": "05d499be50f0c73ff51f",
@@ -1390,7 +1388,7 @@
         "source_urls": [
           "https://athletex.kz/competitions/TengriUltra2026"
         ],
-        "last_checked_at": "2026-12-29T12:53:44+00:00"
+        "last_checked_at": "2026-12-30T12:04:07+00:00"
       },
       {
         "candidate_id": "8594284542683da69c00",
@@ -1416,7 +1414,7 @@
         "source_urls": [
           "https://athletex.kz/competitions/racenation2026"
         ],
-        "last_checked_at": "2026-12-29T12:53:44+00:00"
+        "last_checked_at": "2026-12-30T12:04:07+00:00"
       }
     ],
     "conflicts_and_review": [
@@ -1468,7 +1466,7 @@
         "source_urls": [
           "https://qhm26.athleticfamily.kz/ru"
         ],
-        "last_checked_at": "2026-12-29T12:53:44+00:00"
+        "last_checked_at": "2026-12-30T12:04:07+00:00"
       },
       {
         "candidate_id": "d99f3b407b82c34209f1",
@@ -1501,7 +1499,7 @@
           "https://caspian-marathon.kz/ru/users_list?distance=5",
           "https://www.caspian-marathon.kz/ru/calendar"
         ],
-        "last_checked_at": "2026-12-29T12:53:44+00:00"
+        "last_checked_at": "2026-12-30T12:04:07+00:00"
       },
       {
         "candidate_id": "6ab54358e079088cd4a9",
@@ -1522,7 +1520,7 @@
           "http://triathlon.kg/events/kubok-goroda-biskek-po-duatlonu-estafeta",
           "http://triathlon.kg/events/kubok-g-biskek-po-duatlonu-estafeta"
         ],
-        "last_checked_at": "2026-12-27T11:20:53+00:00"
+        "last_checked_at": "2026-12-30T12:07:17+00:00"
       },
       {
         "candidate_id": "03788d88c96a910101ce",
@@ -1545,7 +1543,7 @@
           "http://triathlon.kg/events/kubok-g-biskek-duatlon-sprint-i-super-sprint",
           "http://triathlon.kg/events/kubok-goroda-biskek-duatlon-sprint-i-super-sprint"
         ],
-        "last_checked_at": "2026-12-27T11:20:53+00:00"
+        "last_checked_at": "2026-12-30T12:07:17+00:00"
       },
       {
         "candidate_id": "74d767f534859600fe49",
@@ -1567,7 +1565,7 @@
           "http://triathlon.kg/events/cempionat-kr-po-triatlonu-age",
           "http://triathlon.kg/events/yssyk-kol-triatlon-standart-deti"
         ],
-        "last_checked_at": "2026-12-27T11:20:53+00:00"
+        "last_checked_at": "2026-12-30T12:07:17+00:00"
       },
       {
         "candidate_id": "06a5692ddda3d95611c5",
@@ -3311,6 +3309,64 @@
         ]
       },
       {
+        "global_organizer_id": "d0b69e3d541469ddc13d",
+        "organizer_id": "bdced3ae0a523d381a67",
+        "name": "",
+        "display_name": "Неустановленный организатор — Иссык-Көл Триатлон (Эстафета)",
+        "identity_status": "UNRESOLVED",
+        "contact_status": "NEEDS_IDENTITY_CHECK",
+        "countries": [
+          "Kyrgyzstan"
+        ],
+        "cities": [],
+        "contacts": {
+          "instagram": [],
+          "telegram": [],
+          "whatsapp": [],
+          "email": [],
+          "phone": [],
+          "website": []
+        },
+        "contact_candidates": {
+          "instagram": [
+            "https://www.instagram.com/triathlon.kg/",
+            "https://www.instagram.com/triathloncenter.kg/",
+            "https://www.instagram.com/bulak.sport/"
+          ],
+          "telegram": [],
+          "whatsapp": [
+            "https://wa.me/996770080108"
+          ],
+          "email": [
+            "triathlon.kg@gmail.com",
+            "office@triathlon.kg",
+            "bulak@2x.jpg",
+            "invite-image@2x.jpg"
+          ],
+          "phone": [
+            "+996770080108",
+            "+996227000180"
+          ],
+          "website": [
+            "http://triathlon.kg/events/issyk-kol-triatlon-estafeta"
+          ]
+        },
+        "event_ids": [
+          "95e9db97936c7e1f1c13"
+        ],
+        "crm_status": "NEW_LEAD",
+        "crm_relation": "CRM_IDENTITY_INSUFFICIENT",
+        "crm_match_id": "",
+        "crm_match_name": "",
+        "crm_match_score": 0.0,
+        "crm_match_reasons": [],
+        "crm_contact_additions": [],
+        "last_contacted_at": "",
+        "source_urls": [
+          "http://triathlon.kg/events/issyk-kol-triatlon-estafeta"
+        ]
+      },
+      {
         "global_organizer_id": "7a652baa6fbca7b08257",
         "organizer_id": "9fb48dcf6d70a3f1eba2",
         "name": "",
@@ -3601,9 +3657,9 @@
         "crm_contact_additions": [],
         "last_contacted_at": "",
         "source_urls": [
+          "http://triathlon.kg/events/yssyk-kol-akvatlon-estafeta-komandnyi-zacet",
           "http://triathlon.kg/events/balykcy-akvatlon-ag",
-          "http://triathlon.kg/events/cempionat-kr-po-akvatlonu-sprint-super-sprint",
-          "http://triathlon.kg/events/yssyk-kol-akvatlon-estafeta-komandnyi-zacet"
+          "http://triathlon.kg/events/cempionat-kr-po-akvatlonu-sprint-super-sprint"
         ]
       },
       {
@@ -4348,62 +4404,6 @@
           "https://marathon.md/ru/marathonfunrun",
           "https://marathon.md/en/marathonfunrun"
         ]
-      },
-      {
-        "global_organizer_id": "f87cb77740056f59d213",
-        "organizer_id": "06d876b3825db501f7bf",
-        "name": "",
-        "display_name": "Неустановленный организатор — Fun run",
-        "identity_status": "UNRESOLVED",
-        "contact_status": "NEEDS_IDENTITY_CHECK",
-        "countries": [
-          "Moldova"
-        ],
-        "cities": [
-          "Chișinău"
-        ],
-        "contacts": {
-          "instagram": [],
-          "telegram": [],
-          "whatsapp": [],
-          "email": [],
-          "phone": [],
-          "website": []
-        },
-        "contact_candidates": {
-          "instagram": [
-            "https://www.instagram.com/chisinaumarathon/"
-          ],
-          "telegram": [],
-          "whatsapp": [],
-          "email": [
-            "event@sporter.md"
-          ],
-          "phone": [
-            "+37322111072"
-          ],
-          "website": [
-            "https://marathon.md/ro/marathonfunrun",
-            "https://marathon.md/ru/marathonfunrun",
-            "https://marathon.md/en/marathonfunrun"
-          ]
-        },
-        "event_ids": [
-          "51db3d2f3c3be7b5bdce"
-        ],
-        "crm_status": "NEW_LEAD",
-        "crm_relation": "CRM_IDENTITY_INSUFFICIENT",
-        "crm_match_id": "",
-        "crm_match_name": "",
-        "crm_match_score": 0.0,
-        "crm_match_reasons": [],
-        "crm_contact_additions": [],
-        "last_contacted_at": "",
-        "source_urls": [
-          "https://marathon.md/ro/marathonfunrun",
-          "https://marathon.md/ru/marathonfunrun",
-          "https://marathon.md/en/marathonfunrun"
-        ]
       }
     ],
     "contact_route_identity_pending": [],
@@ -4639,13 +4639,13 @@
       "country": "Kazakhstan",
       "events": 23,
       "organizers": 22,
-      "last_run_id": "20261229T125344Z",
+      "last_run_id": "20261230T120407Z",
       "status": "PASS_WITH_REVIEW_QUEUE",
       "organizer_research": {
         "market_code": "kz",
-        "observed_at": "2026-12-29T12:58:05+00:00",
+        "observed_at": "2026-12-30T12:08:06+00:00",
         "tasks_processed": 5,
-        "search_hits": 19,
+        "search_hits": 17,
         "candidates_found": 0,
         "contacts_promoted": 0,
         "identities_resolved": 0,
@@ -4657,11 +4657,11 @@
       "country": "Russia",
       "events": 8,
       "organizers": 8,
-      "last_run_id": "20261229T125453Z",
+      "last_run_id": "20261230T120510Z",
       "status": "PASS_WITH_REVIEW_QUEUE",
       "organizer_research": {
         "market_code": "ru",
-        "observed_at": "2026-12-29T12:58:11+00:00",
+        "observed_at": "2026-12-30T12:08:12+00:00",
         "tasks_processed": 5,
         "search_hits": 0,
         "candidates_found": 0,
@@ -4673,15 +4673,15 @@
     },
     "kg": {
       "country": "Kyrgyzstan",
-      "events": 17,
-      "organizers": 18,
-      "last_run_id": "20261227T112053Z",
+      "events": 18,
+      "organizers": 19,
+      "last_run_id": "20261230T120717Z",
       "status": "PASS_WITH_REVIEW_QUEUE",
       "organizer_research": {
         "market_code": "kg",
-        "observed_at": "2026-12-29T12:58:07+00:00",
+        "observed_at": "2026-12-30T12:08:08+00:00",
         "tasks_processed": 5,
-        "search_hits": 28,
+        "search_hits": 19,
         "candidates_found": 0,
         "contacts_promoted": 0,
         "identities_resolved": 0,
@@ -4766,7 +4766,7 @@
       "status": "PASS_WITH_REVIEW_QUEUE",
       "organizer_research": {
         "market_code": "md",
-        "observed_at": "2026-12-29T12:58:11+00:00",
+        "observed_at": "2026-12-30T12:08:12+00:00",
         "tasks_processed": 5,
         "search_hits": 0,
         "candidates_found": 0,
@@ -4784,9 +4784,9 @@
       "status": "PASS_WITH_REVIEW_QUEUE",
       "organizer_research": {
         "market_code": "tj",
-        "observed_at": "2026-12-29T12:58:11+00:00",
+        "observed_at": "2026-12-30T12:08:12+00:00",
         "tasks_processed": 3,
-        "search_hits": 7,
+        "search_hits": 3,
         "candidates_found": 0,
         "contacts_promoted": 0,
         "identities_resolved": 0,
@@ -4798,7 +4798,7 @@
       "country": "Turkmenistan",
       "events": 1,
       "organizers": 1,
-      "last_run_id": "20261226T111335Z",
+      "last_run_id": "20261230T120609Z",
       "status": "PASS_WITH_REVIEW_QUEUE",
       "organizer_research": {}
     },
@@ -4806,7 +4806,7 @@
       "country": "Mongolia",
       "events": 1,
       "organizers": 1,
-      "last_run_id": "20261227T112041Z",
+      "last_run_id": "20261230T120705Z",
       "status": "PASS_WITH_REVIEW_QUEUE",
       "organizer_research": {}
     }

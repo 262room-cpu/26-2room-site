@@ -1,30 +1,30 @@
 {
   "status": "PASS_WITH_REVIEW_QUEUE",
-  "run_id": "20261227T112041Z",
-  "started_at": "2026-12-27T11:20:41+00:00",
+  "run_id": "20261230T120705Z",
+  "started_at": "2026-12-30T12:07:05+00:00",
   "phase": "DONE",
   "queries_completed": 16,
   "urls_discovered": 3,
   "signals_accepted": 3,
-  "urls_checked": 3,
+  "urls_checked": 2,
   "hubs_detected": 0,
   "hub_links_discovered": 0,
   "raw_candidates": 1,
-  "finished_at": "2026-12-27T11:20:53+00:00",
+  "finished_at": "2026-12-30T12:07:16+00:00",
   "last_summary": {
-    "run_id": "20261227T112041Z",
-    "started_at": "2026-12-27T11:20:41+00:00",
-    "finished_at": "2026-12-27T11:20:53+00:00",
+    "run_id": "20261230T120705Z",
+    "started_at": "2026-12-30T12:07:05+00:00",
+    "finished_at": "2026-12-30T12:07:16+00:00",
     "queries": 16,
-    "search_hits_seen": 41,
+    "search_hits_seen": 31,
     "search_hits_accepted": 3,
-    "search_hits_rejected": 38,
+    "search_hits_rejected": 28,
     "page_geo_rejected": 0,
     "signals": 3,
     "private_signals": 0,
     "private_inbox_source": "NONE",
     "urls_discovered": 3,
-    "urls_checked": 3,
+    "urls_checked": 2,
     "hubs_detected": 0,
     "hub_links_discovered": 0,
     "telegram_feeds": 0,
@@ -56,7 +56,13 @@
     "organizer_contact_status_counts": {
       "CONTACTS_MISSING": 1
     },
-    "errors": []
+    "errors": [
+      {
+        "phase": "FETCH",
+        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNVzFkZ3E0aEJVVUc1MlBnTVBVMTVfeGlFYlZydlo3Y09kTXNqQURQQUFwTWVSZ3huWU9nQ2x2b0ZZeWxRVWY4UENEbDRLQWVDdW4zT3J5dzJ3Y1R5VE1GMHk5YTAtdWVDUnV3N0N4d1NrV1EtNnJnZl9KcFBRUkZoZ3B5b19VNXZCbzdObWFTY2taeE9RRW9xWE1PN2sxRU0?oc=5",
+        "error": "HTTPError: HTTP Error 429: Too Many Requests"
+      }
+    ]
   },
   "catalog_source": "SUPABASE:ma.26-2room.com/events_with_stats",
   "telegram_feeds": 0,
