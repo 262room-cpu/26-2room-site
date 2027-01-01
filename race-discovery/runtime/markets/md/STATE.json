@@ -1,29 +1,29 @@
 {
   "status": "PASS_WITH_REVIEW_QUEUE",
-  "run_id": "20261229T125604Z",
-  "started_at": "2026-12-29T12:56:04+00:00",
+  "run_id": "20270101T130334Z",
+  "started_at": "2027-01-01T13:03:34+00:00",
   "phase": "DONE",
   "queries_completed": 16,
-  "urls_discovered": 37,
-  "signals_accepted": 15,
+  "urls_discovered": 36,
+  "signals_accepted": 14,
   "urls_checked": 36,
   "hubs_detected": 1,
   "hub_links_discovered": 25,
   "raw_candidates": 25,
-  "finished_at": "2026-12-29T12:57:39+00:00",
+  "finished_at": "2027-01-01T13:04:44+00:00",
   "last_summary": {
-    "run_id": "20261229T125604Z",
-    "started_at": "2026-12-29T12:56:04+00:00",
-    "finished_at": "2026-12-29T12:57:39+00:00",
+    "run_id": "20270101T130334Z",
+    "started_at": "2027-01-01T13:03:34+00:00",
+    "finished_at": "2027-01-01T13:04:44+00:00",
     "queries": 16,
-    "search_hits_seen": 76,
-    "search_hits_accepted": 15,
-    "search_hits_rejected": 61,
+    "search_hits_seen": 79,
+    "search_hits_accepted": 14,
+    "search_hits_rejected": 65,
     "page_geo_rejected": 0,
-    "signals": 15,
+    "signals": 14,
     "private_signals": 0,
     "private_inbox_source": "NONE",
-    "urls_discovered": 37,
+    "urls_discovered": 36,
     "urls_checked": 36,
     "hubs_detected": 1,
     "hub_links_discovered": 25,
@@ -39,7 +39,7 @@
     "updated": 1,
     "conflicts": 2,
     "catalog_source": "SUPABASE:ma.26-2room.com/events_with_stats",
-    "catalog_events": 142,
+    "catalog_events": 144,
     "catalog_relations": {
       "NOT_IN_APP": 8
     },
@@ -58,13 +58,7 @@
     "organizer_contact_status_counts": {
       "NEEDS_IDENTITY_CHECK": 8
     },
-    "errors": [
-      {
-        "phase": "FETCH",
-        "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPYkhfa0FwRWE0Q3RjVTdtUmJQMWVFLXlKRjVGZzZwUHFzamlNS3NmS3NJdVFucTNlM1Z5M2Znb0NkRUR0MERBNjJhaWdFU1RXYzFrWjZZU1YyUkNXbTcwVkNNXzlHRUp0TjlHXy1SMF9VNHJkYi05QkRfc0pLd1l4a2NGNmV6SmV5a0w1Q3h2aHFhRWdxVXBOQkFMTXJVRDZtYjVxM295ZERHNGRySEtNbUQ0WlZNaE0?oc=5",
-        "error": "HTTPError: HTTP Error 429: Too Many Requests"
-      }
-    ]
+    "errors": []
   },
   "catalog_source": "SUPABASE:ma.26-2room.com/events_with_stats",
   "telegram_feeds": 0,
