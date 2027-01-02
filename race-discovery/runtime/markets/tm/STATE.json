@@ -1,29 +1,29 @@
 {
   "status": "PASS_WITH_REVIEW_QUEUE",
-  "run_id": "20261230T120609Z",
-  "started_at": "2026-12-30T12:06:09+00:00",
+  "run_id": "20270102T114141Z",
+  "started_at": "2027-01-02T11:41:41+00:00",
   "phase": "DONE",
   "queries_completed": 16,
-  "urls_discovered": 12,
+  "urls_discovered": 10,
   "signals_accepted": 10,
   "urls_checked": 8,
   "hubs_detected": 0,
   "hub_links_discovered": 0,
   "raw_candidates": 0,
-  "finished_at": "2026-12-30T12:07:05+00:00",
+  "finished_at": "2027-01-02T11:42:36+00:00",
   "last_summary": {
-    "run_id": "20261230T120609Z",
-    "started_at": "2026-12-30T12:06:09+00:00",
-    "finished_at": "2026-12-30T12:07:05+00:00",
+    "run_id": "20270102T114141Z",
+    "started_at": "2027-01-02T11:41:41+00:00",
+    "finished_at": "2027-01-02T11:42:36+00:00",
     "queries": 16,
-    "search_hits_seen": 53,
+    "search_hits_seen": 86,
     "search_hits_accepted": 10,
-    "search_hits_rejected": 43,
+    "search_hits_rejected": 76,
     "page_geo_rejected": 0,
     "signals": 10,
     "private_signals": 0,
     "private_inbox_source": "NONE",
-    "urls_discovered": 12,
+    "urls_discovered": 10,
     "urls_checked": 8,
     "hubs_detected": 0,
     "hub_links_discovered": 0,
@@ -39,7 +39,7 @@
     "updated": 0,
     "conflicts": 0,
     "catalog_source": "SUPABASE:ma.26-2room.com/events_with_stats",
-    "catalog_events": 142,
+    "catalog_events": 145,
     "catalog_relations": {
       "NOT_IN_APP": 1
     },
@@ -57,16 +57,6 @@
       "NEEDS_IDENTITY_CHECK": 1
     },
     "errors": [
-      {
-        "phase": "FETCH",
-        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQQV9RazZoS2FLbl9xVGJhZlF2aFpNMXhaTWJBQjUwSHZ3SnY0QnlPWDd0N1I3Yy1NWVlGQjVraGt3dDZrWVoyVGx4Z2xRUlJFLTl6UTNzSl9UTUhHeW43aWp0NXR2cWt6NjVHUUw5OV9rVlFjSVVCZUt6X29JRkh3bmcxN3dkSWFTU3NJWHplcXJrZGUzZDNQZ3EyT0Q1cjhoLUxzQ0Vzdw?oc=5",
-        "error": "HTTPError: HTTP Error 429: Too Many Requests"
-      },
-      {
-        "phase": "FETCH",
-        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOeWJVOEg5UnVWcTBqa1M2WE9OUE54YWJqYnpVUWVCeTczaUdaYndybDN3T1c1cll1bGF0UDVrZF9rMGJoNzhyTGUxRmtIMGF4NDI0WFBhazc2TDBrV21jV1FIU05mak9vcFJkYlphSjZCZjM2WUVKZ2FHRW1CQ3R5VXpac3M1SDFBemlhOC05dlY?oc=5",
-        "error": "HTTPError: HTTP Error 429: Too Many Requests"
-      },
       {
         "phase": "FETCH",
         "url": "https://sportcom.gov.tm/ru/",
